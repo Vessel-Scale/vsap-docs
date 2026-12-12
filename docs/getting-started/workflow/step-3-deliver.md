@@ -3,7 +3,7 @@ tags:
   - getting-started
 ---
 
-# Deliver to respondents
+# 4 — Deliver to respondents
 
 Start your assessment, share links, and follow response progress. Use an anonymous link or personalized invitations, then move to Results Review when collection is complete.
 

@@ -3,7 +3,7 @@ tags:
   - getting-started
 ---
 
-# Assign an assessment
+# 3 — Assign an assessment
 
 Choose an account and template, then plan dates, recipients, and response options. Optionally set a response target and reminders, and review the draft before starting collection.
 

@@ -16,15 +16,15 @@ These are the same three illustrations used by the product’s Getting Started l
 
 <div class="grid cards" markdown>
 
-- **1. Prepare**
+- **Prepare**
 
     ![Prepare: accounts and intake, assessments and surveys](../assets/workflow/prepare.svg)
 
-- **2. Deliver**
+- **Deliver**
 
     ![Deliver: responses, scoring, recommendations, reports and actions](../assets/workflow/deliver.svg)
 
-- **3. Analyze**
+- **Analyze**
 
     ![Analyze: dashboards, ecosystem intelligence and progress over time](../assets/workflow/analyze.svg)
 
@@ -36,16 +36,16 @@ Select a phase in the illustrated header to jump to its cards. Select **Show me 
 
 The guides and actions reflect your role, enabled features, and organization’s terminology. Some actions ask you to choose an account or assessment first.
 
-## 1. Prepare
+## Prepare
 
-| Card | What you do |
-| --- | --- |
-| [Add an account](before-you-begin/add-account.md) | Keep an organization’s contacts and results together; enter its information or share an intake form. |
-| [Design an assessment](before-you-begin/design-assessment.md) | Browse the Shared Template Library, copy a starting template, tailor questions, scoring, and recommendations, then publish your reusable template. |
+| Step | Card | What you do |
+| --- | --- | --- |
+| 1 | [Add an account](before-you-begin/add-account.md) | Keep an organization’s contacts and results together; enter its information or share an intake form. |
+| 2 | [Design an assessment](before-you-begin/design-assessment.md) | Browse the Shared Template Library, copy a starting template, tailor questions, scoring, and recommendations, then publish your reusable template. |
 
 For your first template, work with the Vessel team to connect your assessment’s recommendations to the services, programs, and expertise your organization can provide.
 
-## 2. Deliver
+## Deliver
 
 ![Deliver cards and workflow steps](../assets/screenshots/v279/getting-started-deliver.png)
 
@@ -58,7 +58,7 @@ For your first template, work with the Vessel team to connect your assessment’
 
 **Draft → In Progress → Results Review → Closed** describes an individual assessment’s status. Publishing a Library template prepares reusable content; moving an assigned assessment to In Progress starts collection. The older standalone Publish guide is retained at [Start response collection](workflow/step-2-publish.md).
 
-## 3. Analyze
+## Analyze
 
 | Card | Explore |
 | --- | --- |
@@ -83,7 +83,7 @@ Use [FAQ](../faq.md) for common questions or contact [support@vesselscale.com](m
 
 ## Numbering and contextual help
 
-The landing page numbers the complete workflow **1–6**: Add an account, Design an assessment, Assign an assessment, Deliver to respondents, Build your report, Share the results. Prepare contains steps 1–2; Deliver contains steps 3–6. Analyze provides the wider exploration tools. The collection workflow also separates starting an assessment from delivering its links.
+The phase labels **Prepare**, **Deliver**, and **Analyze** are unnumbered. The landing page numbers the complete workflow **1–6**: Add an account, Design an assessment, Assign an assessment, Deliver to respondents, Build your report, Share the results. Prepare contains steps 1–2; Deliver contains steps 3–6. Analyze provides the wider exploration tools. The collection workflow also separates starting an assessment from delivering its links.
 
 Use a card’s action to start work and **Show me how** for guidance. The header **Help** button opens the relevant quick guide where supported; its detailed help link opens the Help Center. Other screens open contextual documentation directly. The help drawer also offers videos and the Help Assistant. Clients and View as Client use client-specific guidance.
 

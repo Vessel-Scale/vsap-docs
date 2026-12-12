@@ -3,7 +3,7 @@ tags:
   - getting-started
 ---
 
-# Share the results
+# 6 — Share the results
 
 Review next steps with the client, share the web report, and choose an AI PDF or Print to PDF. Confirm report access and refine the actions that will carry into the Action Tracker when you first close the assessment.
 

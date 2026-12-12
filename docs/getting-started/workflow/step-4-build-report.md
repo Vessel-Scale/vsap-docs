@@ -3,7 +3,7 @@ tags:
   - getting-started
 ---
 
-# Build your report
+# 5 — Build your report
 
 Combine a reusable web report template with findings and recommendations from each assessment. Add your analysis and Plan of Action in Report Builder, then preview how they appear alongside the template’s standard content.
 

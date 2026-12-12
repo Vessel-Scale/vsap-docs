@@ -3,7 +3,7 @@ tags:
   - getting-started
 ---
 
-# Design an assessment
+# 2 — Design an assessment
 
 Start with a Vessel template, then tailor questions and recommendations to your organization. Adjust categories and scoring to fit your goals, then preview and publish a reusable template for future assessments.
 

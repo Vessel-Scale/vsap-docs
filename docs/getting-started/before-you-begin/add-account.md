@@ -3,7 +3,7 @@ tags:
   - getting-started
 ---
 
-# Add an account
+# 1 — Add an account
 
 Give each client organization a home for its assessments and results. Add business details and contacts yourself, or share an intake form so organizations can enter their own information.
 
