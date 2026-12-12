@@ -34,3 +34,7 @@ Turn assessments into useful client results and measurable outcomes. Start with 
 | Settings | [Overview](settings/index.md), [branding](settings/branding.md), [users](settings/users.md), [roles](settings/permissions.md), [email](settings/email-templates.md), [custom data](settings/custom-data/index.md), [profile](settings/user-profile.md) |
 
 Available tools and labels vary with your role, enabled features, and organization’s terminology. For common questions, visit [FAQ](faq.md). Contact [support@vesselscale.com](mailto:support@vesselscale.com) for help.
+
+## Assessment and reporting help for v2.79
+
+Start with the [full Getting Started guide](getting-started/index.md), then use [Assessment Details](assessments/details.md), [Report Builder](assessments/report-builder.md), [assessor scoring and industry averages](assessments/scoring.md), [questionnaire preview and sharing](library/preview.md), and [PDF Reports](assessments/pdf-reports.md). Clients have their own [Getting Started guide](client-portal/getting-started.md).

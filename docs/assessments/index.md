@@ -26,3 +26,7 @@ Follow the in-product Getting Started guide: **Assign an assessment → Deliver 
 Client-private assessments remain hidden from ordinary admin and AE views. Account and response access also follow your permissions.
 
 [Assign an assessment](create.md) · [Assessment details](details.md) · [Getting Started](../getting-started/index.md) · [Library](../library/index.md)
+
+## Current assessment workspace
+
+Use **Summary** for workflow and participation, **Report Builder** for scores, findings and saved report previews, and **Actions** after closure. See [Assessment Details](details.md), [Report Builder](report-builder.md), [assessor scoring and industry averages](scoring.md), and [PDF on/off behavior](pdf-reports.md).

@@ -20,3 +20,9 @@ Use benchmarks to identify questions for discussion: where are the strongest res
 Clients see their own account’s results and the industry context made available to them; the client industry view does not expose other organizations’ staff account summaries.
 
 [Client dashboard](index.md) · [Your assessments](assessments-table.md) · [NAICS hierarchy](../industries/hierarchy.md)
+
+## Responses vs. industry by question
+
+Where your organization enables it for the assessment, the dashboard can show **Responses vs. industry**. Review your own answer alongside the available industry average for each question. This is separate from the industry score benchmarking and industry browsing views.
+
+Availability depends on the assessment’s question comparison setting and eligible comparison data. The organization count is not displayed. Some comparisons are withheld or unavailable; this is not a zero answer or score. Contact your account executive when you need help interpreting the comparison or understanding the period used.

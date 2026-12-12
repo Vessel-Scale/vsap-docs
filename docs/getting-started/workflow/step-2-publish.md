@@ -16,3 +16,7 @@ Starting collection is part of **Deliver → Deliver to respondents** in the cur
 Publishing a reusable Library template and starting an account assessment are separate actions. Publish the template before assigning it; start the assigned assessment before asking respondents to participate.
 
 [Back to Getting Started](../index.md) · [Assign an assessment](step-1-assign.md)
+
+## Confirm the delivery settings
+
+Check the assigned assessment’s saved presentation and response settings before starting. Library preview switches do not save the respondent layout. A Library public preview link lets people inspect content; collect real responses with this assessment’s anonymous or personalized link.

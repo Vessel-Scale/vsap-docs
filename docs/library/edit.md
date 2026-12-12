@@ -64,3 +64,11 @@ The published editor is **text-only**: scores, ordering, and structure are locke
 ![Published template editor with text-only editing notice](../assets/screenshots/v275/published-editor.png)
 
 [Library](index.md) · [Create a template](create.md) · [Scoring](scoring.md) · [Editing icons](editing-icons.md)
+
+## Presentation and shared previews
+
+Set the default questionnaire presentation, including one-question delivery where offered. Use rich text for category names, descriptions and question labels, then check the result in the questionnaire and report. For company-dependent rules, supply the organization context needed to test the path.
+
+[Preview options and public sharing](preview.md) explains every preview switch, their on/off behavior and how to test conditional requirements. Preview switches are temporary; save delivery settings separately.
+
+Industry settings include the report’s **Industry average period** and a separate **Show industry average by question in the client portal** opt-in. See [Scoring](../assessments/scoring.md#industry-averages).

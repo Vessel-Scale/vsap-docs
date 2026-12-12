@@ -108,3 +108,7 @@ Media uploaded to the library can be referenced in:
 - [Custom Data](index.md) - Custom data overview
 - [Settings](../index.md) - Settings overview
 - [Web Reports](../web-reports.md) - Uses media in report templates
+
+## Reusing an existing media source
+
+When an upload or import recognizes an existing source URL, the editor can reuse the media already in the library and show reuse feedback. Review the selected item and its preview before saving rather than expecting a duplicate upload.

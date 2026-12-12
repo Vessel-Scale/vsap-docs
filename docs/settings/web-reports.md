@@ -104,3 +104,38 @@ Use inline-styled semantic HTML for panels, callouts, cards, and roadmaps. Prefe
 Give the internal creator an exact public page URL and explain what to reuse. It fetches individual pages; it does not crawl a site or authenticate to private content. Scraped images are added to the tenant’s media library. Repeated matching full image URLs reuse active library items, including images shared across pages or added manually by URL. Older uploads without source URLs and identical images at different URLs may not match. Failed image uploads are omitted, so check the resulting layout.
 
 Review the edited fields rather than relying solely on the AI’s description of what changed. Test narrow-screen and printable output, confirm dynamic sections still work, then save and reopen. YAML syntax validation alone does not prove successful import or correct rendering.
+
+## Report content and reader controls in v2.79
+
+![Report content and reader controls](../assets/screenshots/v279/report-content-settings.jpg)
+
+Review these settings for each reusable report and save the template. Preview it with the intended assessment, then open the saved report to verify the reader’s result.
+
+| Control | On | Off |
+| --- | --- | --- |
+| Show text responses | Includes text questions and their full answers in web and AI PDF reports. | Omits those text answers; off by default. |
+| Include Unscored Question Responses | Includes non-text unscored question responses in the Unscored Questions section. | Omits those response details. Text questions use their own switch. |
+| Show Evidence | Shows supporting evidence where available. | Hides report evidence presentation. |
+| Enable Response Distribution Popup | Allows the reader to inspect available response distributions. | Removes that popup interaction. |
+| Show Table of Contents | Shows report navigation. | Hides the contents. |
+| Include subheadings in table of contents | Adds expandable category/subsection headings. | Keeps navigation at the main-section level; off by default. |
+| Enable Deep Linking | Allows navigation links to target report locations. | Disables that report navigation behavior. |
+| Show Table of Contents Button / Show Expand/Collapse All Button | Provides the corresponding reader controls. | Hides the corresponding buttons. |
+| Show Print Button | Provides the report’s Print control. | Hides that control. |
+| Enable AI PDF | Print starts an AI-designed PDF in a new tab. | Print opens the browser print dialog. |
+
+Scored questions, unscored non-text questions and text responses serve different purposes. Check both content switches when a response appears to be missing. Report Builder’s editing view always shows both so the reviewer can inspect the source responses; these switches control the reader’s web and AI PDF reports. Numeric responses can include distributions; numeric averages follow their units’ rounding conventions.
+
+## Industry average by question
+
+Add an **Industry average by question** section where needed in the report design. Its comparison period is configured independently from the client portal’s question comparison opt-in. Use the assessment’s industry average period or the report section’s available period options as appropriate. Missing or suppressed industry data is not a zero result; the report does not disclose the industry organization count.
+
+## Editing reusable content with AI
+
+Where the report editor offers HTML editing or AI assistance, select the relevant block and describe the change to the existing content. Review the resulting HTML and preview before saving. Use the searchable prompt picker where offered to find reusable instructions. For layout, cover and density controls see [PDF settings](pdf-reports.md).
+
+## Subsections and navigation titles
+
+Use **Add Subsection** in content blocks for a named subdivision. Its heading follows the report’s subsection style and can appear in the table of contents when subheadings are enabled. Arrange blocks and subsections in the intended reading order, then check the saved web report and PDF. Use the available navigation title and icon settings to keep sidebar labels clear.
+
+The Executive Summary’s **Show Overall Score Graphic**, the scoring legend and cover contact information have their own section controls. Turning one off changes that section’s presentation; it does not erase the source assessment data. Review the report after changing a section or reader control.

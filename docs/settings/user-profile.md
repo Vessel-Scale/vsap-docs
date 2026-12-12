@@ -21,3 +21,7 @@ In the **Change Password** section, enter your current password, enter and confi
 If you forgot the current password, use the sign-in page’s password reset flow. Your organization’s sign-in method and policies can affect available profile/password controls.
 
 [Client account information](../client-portal/index.md) · [Account details](../accounts/details.md) · [Permissions](permissions.md)
+
+## Profile photo
+
+Use the profile’s photo controls to upload or remove your contact photo where available, then confirm the saved result. Profile permissions still determine which fields you can edit.

@@ -305,3 +305,13 @@ If something prevents the form from completing, an error message is shown. The v
 - **Preset + customize** — The fastest way to create a new form is to apply a preset, then make targeted adjustments.
 - **Data-only forms** — Disable **Create Assessment** to use the intake form purely for data collection without triggering any assessment workflow.
 - **Multiple forms** — You can have many inactive forms (e.g., for different regions or assessment types) and share their specific URLs without affecting the default form.
+
+## Individual intake and existing accounts
+
+![Assign assessment to specific accounts and destination routing](../assets/screenshots/v279/intake-destination-accounts.jpg)
+
+**Assign assessment to specific accounts** sends each individual response to every **Destination account** configured by an administrator. Select at least one account in the settings; type to search the account picker. Participants do not select or change the routing. The platform creates independent assessments for the configured accounts, receives one response and moves the assessments to Results Review. No account user is created.
+
+Review contact naming and required fields. Email can be optional in this mode; when supplied it must still be valid. The standard company intake path requires email. If the assessment naming template uses the contact email, make email required. Contact name fields can personalize the assessment name. Preview the form’s enabled pages for this path rather than assuming the company lookup and new-company workflow applies. Keep the original company intake path for forms intended to create or identify business accounts.
+
+If Create Assessment is enabled, confirm the selected assessment type and redirect behavior as well as the destination account before distributing the public form link.

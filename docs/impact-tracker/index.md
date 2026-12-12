@@ -43,3 +43,7 @@ Use the map to see where savings, revenue opportunities, jobs, time savings, and
 List names can follow your organization’s terminology.
 
 [Impact metrics](metrics.md) · [Collaboration](collaboration.md) · [Share the results](../getting-started/workflow/step-5-provide-results.md)
+
+## Priorities after assessment closure
+
+Review the proposed actions at first closure, then manage subsequent changes in the tracker. Priority sorting follows severity order rather than alphabetic labels, so review the selected sort direction when prioritizing work. Reclosing an assessment does not recreate its action items.

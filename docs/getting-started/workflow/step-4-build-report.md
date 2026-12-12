@@ -7,9 +7,9 @@ tags:
 
 Combine a reusable web report template with findings and recommendations from each assessment. Add your analysis and Plan of Action in Report Builder, then preview how they appear alongside the template’s standard content.
 
-![Build your report guide in Getting Started](../../assets/screenshots/v275/guide-build-your-report.png)
+![Build your report guide in Getting Started](../../assets/screenshots/v279/guide-build-your-report.png)
 
-Open **Getting Started** in the application and select this card to read its guide. Use the action button to continue to the relevant workspace. Available actions depend on your role and enabled features.
+Open **Getting Started** in the application and select **Show me how** on this card to read its guide. Use the action button to continue to the relevant workspace. Available actions depend on your role and enabled features.
 
 ## Web report template: reusable content
 
@@ -22,7 +22,7 @@ Include the dynamic sections you want the template to display, such as category 
 
 ## Report Builder: results and recommendations
 
-The Report Builder is where you develop the content that changes for each assessment. Once responses are available, open the assessment’s details and choose Build Report or its Analysis tab to review scores and responses. Move to Results Review when response collection is finished.
+The Report Builder is where you develop the content that changes for each assessment. When collection is finished, move to Results Review. With received responses available, open the assessment’s details and choose the Report Builder tab to review scores and responses.
 
 Document the strengths, gaps, root causes, notes, and recommendations supported by this assessment’s results. Build a Plan of Action that connects those findings to practical next steps, including the services, programs, and resources your organization can offer.
 
@@ -30,6 +30,14 @@ Where enabled, AI smart suggestions can help draft category findings and recomme
 
 Save your notes and recommendations, then preview the assessment using your chosen web report template. The report combines the template’s reusable introduction, methodology, and about content with this assessment’s scores, analysis, recommendations, and Plan of Action.
 
+
+## Current Report Builder workflow
+
+Open **Assessment Details → Report Builder**, choose the report template and navigate its sections in the sidebar. The tab becomes available in Results Review or Closed with received responses. It replaces the former Analysis tab.
+
+Review response distributions and evidence, edit assessment-specific findings, check assessor scores if enabled, and build the Plan of Action. Smart Solutions supports reviewing proposed edits alongside a conversation. After the initial Save and apply, later chat edits enter report drafts and still need **Save Changes**.
+
+Save before using the final preview or link. If the preview warns about drafts, **Save & Preview** includes your changes; **Preview Saved Report** uses the previously saved content. Check text responses, unscored questions, evidence and industry sections against the report template’s settings. See the [complete Report Builder reference](../../assessments/report-builder.md).
 
 ## Continue
 

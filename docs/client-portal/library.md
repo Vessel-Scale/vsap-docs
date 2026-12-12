@@ -7,7 +7,7 @@ tags:
 
 Open **Library** in the Client Portal or choose **Find an assessment** in Getting Started. This catalog contains the published assessment types your administrator has made visible to clients.
 
-![Client-visible assessment Library](../assets/screenshots/v275/client-library.png)
+![Client-visible assessment Library](../assets/screenshots/v279/client-library.jpg)
 
 ## Find a useful template
 
@@ -24,3 +24,9 @@ If you want to keep self-created work within your account team, review **Privacy
 Clients use the supplied templates; they do not design staff Library content. The catalog shows eligible top-level types. Child assessments follow their parent’s workflow.
 
 [Client Getting Started](getting-started.md) · [Your assessments](assessments-table.md) · [Available assessment catalog](all-available-assessments.md)
+
+## Preview before creating an assessment
+
+A questionnaire preview lets you review content and presentation before taking an assessment. Where preview options are available, **One question at a time** shows one question per screen; **Show all sections on one page** combines sections when one-question mode is off; **Explore all questions (allow skipping)** shows the authored content without enforcing required answers or conditional visibility.
+
+Preview switches are temporary. Use the delivery settings available when configuring your own assessment, or ask your account executive for changes. A public preview link is for reviewing questions; use Take Assessment or the assigned response link to submit real answers.

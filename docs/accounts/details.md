@@ -39,3 +39,16 @@ Choose **View as Client** from the account overview to enter this account’s po
 Preview uses your staff permissions. Assessments a client has hidden with **Hide from account executives & admins** remain hidden from ordinary staff during preview. See [Client Portal staff guide](../client-portal/ae-notes.md).
 
 [Accounts](index.md) · [Edit account](edit.md) · [Assessments](../assessments/details.md)
+
+## Choose client portal comparison questions
+
+Open an account and choose **Client portal questions**. Select the assessment type, then choose the scope:
+
+- **All accounts (default)** sets the default question list for that type.
+- **This account only** sets an override for the selected account.
+
+Add questions from Available questions, remove unwanted entries from Shown to clients, and use the up/down controls to order them. Use **Save** and confirm the result. **Show all questions** resets the global list; **Reset to default** returns an account to the default selection. An empty saved selection means all questions are shown, not none.
+
+![Client portal comparison question configuration](../assets/screenshots/v279/client-portal-question-settings.jpg)
+
+This chooses the question list for the client portal comparison. It does not remove questions from the questionnaire or turn on industry comparisons. Enable **Show industry average by question in the client portal** on the relevant assessment/type separately, then check the result through View as Client. Report industry periods and sections are configured separately.

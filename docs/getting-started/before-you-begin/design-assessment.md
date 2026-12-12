@@ -7,9 +7,9 @@ tags:
 
 Start with a Vessel template, then tailor questions and recommendations to your organization. Adjust categories and scoring to fit your goals, then preview and publish a reusable template for future assessments.
 
-![Design an assessment guide in Getting Started](../../assets/screenshots/v275/guide-design-an-assessment.png)
+![Design an assessment guide in Getting Started](../../assets/screenshots/v279/guide-design-an-assessment.png)
 
-Open **Getting Started** in the application and select this card to read its guide. Use the action button to continue to the relevant workspace. Available actions depend on your role and enabled features.
+Open **Getting Started** in the application and select **Show me how** on this card to read its guide. Use the action button to continue to the relevant workspace. Available actions depend on your role and enabled features.
 
 ## Start with the Shared Template Library
 
@@ -40,6 +40,12 @@ Where enabled, use AI Creator in the template editor to help draft or refine ass
 
 Use the assistant alongside your own expertise and support from the Vessel team. Review the proposed questions, scoring, and suggestions, then preview and test the template before publishing it for client use.
 
+
+## Check the respondent experience
+
+Use rich text to make category instructions and question labels readable. Set questionnaire presentation defaults, test the [preview switches](../../library/preview.md), and turn **Explore all questions** off when checking required answers and conditional paths. A shared public preview lets collaborators review content; it is separate from a response collection link.
+
+Review industry settings before publishing: report industry averages and the client portal’s question comparisons are independent choices. After changing scoring or feedback, preview the category ranges and recommendations again.
 
 ## Continue
 

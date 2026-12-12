@@ -7,9 +7,9 @@ tags:
 
 Review next steps with the client, share the web report, and choose an AI PDF or Print to PDF. Confirm report access and refine the actions that will carry into the Action Tracker when you first close the assessment.
 
-![Share the results guide in Getting Started](../../assets/screenshots/v275/guide-share-the-results.png)
+![Share the results guide in Getting Started](../../assets/screenshots/v279/guide-share-the-results.png)
 
-Open **Getting Started** in the application and select this card to read its guide. Use the action button to continue to the relevant workspace. Available actions depend on your role and enabled features.
+Open **Getting Started** in the application and select **Show me how** on this card to read its guide. Use the action button to continue to the relevant workspace. Available actions depend on your role and enabled features.
 
 ## Review suggestions and agree on project next steps
 
@@ -45,6 +45,16 @@ For a browser-produced PDF of the web report, use Print on the report when avail
 Print to PDF uses the web report’s print layout and does not run AI PDF generation. Use it when you want to save or print the report directly from your browser.
 
 
+## Use the Share Report dialog
+
+Open **Share Report** for the intended assessment. In **Web Reports**, identify the correct template, check whether it is enabled for clients, and use its open or copy-link control. Where permitted, edit its configuration or use **Manage All Web Reports** for reusable designs. Access is controlled per assessment/report entry; do not assume enabling one report enables every report for an account.
+
+The PDF area lists available generated outputs and their open, copy-link or download actions. Select the intended version. Save and regenerate after changing notes, responses or scores; a stored PDF does not update itself.
+
+**Enable AI PDF off:** the report’s Print button opens browser printing. **Enable AI PDF on:** that button starts AI PDF generation in a new tab. The browser’s own Print command is available separately. See [PDF Reports](../../assessments/pdf-reports.md).
+
 ## Continue
 
 [Track and measure impact](../../impact-tracker/index.md) · [PDF reports](../../assessments/pdf-reports.md) · [Explore your dashboard](../../dashboard/index.md)
+
+![Current Share Report dialog](../../assets/screenshots/v279/share-report.jpg)

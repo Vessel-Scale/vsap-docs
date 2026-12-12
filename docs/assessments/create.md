@@ -29,3 +29,11 @@ Change the status to **In Progress** when ready, check that any configured respo
 Clients can select a visible template from their Library and choose **Create This Assessment for My Account**. The account and type are prefilled. Clients can choose **Privacy → Hide from account executives & admins** for work they want to keep within their account team. This does not grant template-editing permissions.
 
 [Assignment guide](../getting-started/workflow/step-1-assign.md) · [Assessment details](details.md) · [Client Library](../client-portal/library.md)
+
+## Presentation, optional targets and report settings
+
+Leave **Target Responses** blank if there is no planned response count. Review it after changing direct recipients. Use **Question Display → Show one question at a time** to choose one-question delivery, or leave it off for multiple questions. Check these saved presentation settings before starting collection; preview-only switches do not change a delivered questionnaire.
+
+Choose **Assessor Scoring → Report scores** to use response scores only, assessor and response scores with delta, assessor scores only, or a category score override. Enter and save assessor values later in Report Builder. See [Scoring](scoring.md#assessor-scoring).
+
+**Industry average period** can inherit the assessment type default, omit industry averages, use responses from all years or use the same year as the assessment. **Show industry average by question in the client portal** is an independent opt-in. Review both for the intended audience.

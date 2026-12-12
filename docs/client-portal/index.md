@@ -7,7 +7,7 @@ tags:
 
 The Client Portal brings your own organization’s assessments, results, reports, and follow-up work together. Start with **Getting Started** for the role-specific **Prepare → Assess → Review and act** guide.
 
-![Client dashboard in staff preview mode](../assets/screenshots/v275/client-dashboard.png)
+![Client dashboard in staff preview mode](../assets/screenshots/v279/client-dashboard.jpg)
 
 ## Find your next task
 
@@ -38,3 +38,7 @@ Where available, use **Account** to keep your organization’s information curre
 Staff enter this layout through **Account → Overview → View as Client** and return with **Return to Account**. Preview keeps staff permissions, so client-private assessments stay hidden from ordinary staff. Screenshots with the Preview Mode banner illustrate this staff preview.
 
 [Client Getting Started](getting-started.md) · [Assessments](assessments-table.md) · [Library](library.md) · [Staff guide](ae-notes.md)
+
+## Help and the updated report experience
+
+Use **Show me how**, the header Help button, detailed help links and Video Tutorials for guidance available in your portal. [Getting Started](getting-started.md) explains the current cards, questionnaire display options, report access and PDF behavior. [Industry context](industry-benchmarking.md#responses-vs-industry-by-question) explains the optional question comparisons.

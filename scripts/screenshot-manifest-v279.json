@@ -1,0 +1,426 @@
+{
+  "account-details": {
+    "file": "docs/assets/screenshots/v279/account-details.jpg",
+    "source_origin": "https://demo.schema-qa.vesselscale.com",
+    "source_path": "/account/00000000-0000-0000-0000-000000000003",
+    "captured_utc": "2026-12-11T20:32:32.965Z",
+    "mode": "Existing signed-in QA browser",
+    "used_by": []
+  },
+  "ai-pdf-disabled": {
+    "file": "docs/assets/screenshots/v279/ai-pdf-disabled.jpg",
+    "source_origin": "https://demo.schema-qa.vesselscale.com",
+    "source_path": "/evaluation-assessment-list/reports/3e707ee3-2198-463d-a5a6-03b29559cbe9",
+    "captured_utc": "2026-12-11T20:36:01.530Z",
+    "mode": "Existing signed-in QA browser",
+    "used_by": [
+      "docs/settings/pdf-reports.md"
+    ]
+  },
+  "ai-pdf-enabled": {
+    "file": "docs/assets/screenshots/v279/ai-pdf-enabled.jpg",
+    "source_origin": "https://demo.schema-qa.vesselscale.com",
+    "source_path": "/evaluation-assessment-list/reports/3e707ee3-2198-463d-a5a6-03b29559cbe9",
+    "captured_utc": "2026-12-11T20:36:02.331Z",
+    "mode": "Existing signed-in QA browser",
+    "used_by": [
+      "docs/assessments/pdf-reports.md"
+    ]
+  },
+  "assessment-report-preview": {
+    "file": "docs/assets/screenshots/v279/assessment-report-preview.jpg",
+    "source_origin": "https://demo.schema-qa.vesselscale.com",
+    "source_path": "/evaluation-assessment-detail/bd3f6a72-1207-47f9-8cae-dd3394fdd4d4",
+    "captured_utc": "2026-12-11T20:38:12.123Z",
+    "mode": "Existing signed-in QA browser",
+    "used_by": [
+      "docs/assessments/report-builder.md"
+    ]
+  },
+  "assessment-summary": {
+    "file": "docs/assets/screenshots/v279/assessment-summary.jpg",
+    "source_origin": "https://demo.schema-qa.vesselscale.com",
+    "source_path": "/evaluation-assessment-detail/7a228c45-98ba-45f8-b0ba-5503d7beacfb",
+    "captured_utc": "2026-12-11T20:36:29.249Z",
+    "mode": "Existing signed-in QA browser",
+    "used_by": [
+      "docs/assessments/details.md"
+    ]
+  },
+  "assessor-scoring-modes": {
+    "file": "docs/assets/screenshots/v279/assessor-scoring-modes.jpg",
+    "source_origin": "https://demo.schema-qa.vesselscale.com",
+    "source_path": "/evaluation-assessment-detail/7a228c45-98ba-45f8-b0ba-5503d7beacfb/edit",
+    "captured_utc": "2026-12-11T20:37:18.362Z",
+    "mode": "Existing signed-in QA browser",
+    "used_by": [
+      "docs/assessments/scoring.md"
+    ]
+  },
+  "client-assessments": {
+    "file": "docs/assets/screenshots/v279/client-assessments.jpg",
+    "source_origin": "https://demo.schema-qa.vesselscale.com",
+    "source_path": "/account/00000000-0000-0000-0000-000000000003/client-portal/assessments",
+    "captured_utc": "2026-12-11T20:34:46.652Z",
+    "mode": "Existing signed-in QA browser",
+    "used_by": [
+      "docs/client-portal/assessments-table.md"
+    ]
+  },
+  "client-dashboard": {
+    "file": "docs/assets/screenshots/v279/client-dashboard.jpg",
+    "source_origin": "https://demo.schema-qa.vesselscale.com",
+    "source_path": "/account/00000000-0000-0000-0000-000000000003/client-portal/dashboard",
+    "captured_utc": "2026-12-11T20:34:58.131Z",
+    "mode": "Existing signed-in QA browser",
+    "used_by": [
+      "docs/client-portal/index.md"
+    ]
+  },
+  "client-getting-started": {
+    "file": "docs/assets/screenshots/v279/client-getting-started.jpg",
+    "source_origin": "https://demo.schema-qa.vesselscale.com",
+    "source_path": "/account/00000000-0000-0000-0000-000000000003/client-portal/get-started",
+    "captured_utc": "2026-12-11T20:33:46.565Z",
+    "mode": "Existing signed-in QA browser",
+    "used_by": [
+      "docs/client-portal/getting-started.md"
+    ]
+  },
+  "client-guide-complete-your-responses": {
+    "file": "docs/assets/screenshots/v279/client-guide-complete-your-responses.jpg",
+    "source_origin": "https://demo.schema-qa.vesselscale.com",
+    "source_path": "/account/00000000-0000-0000-0000-000000000003/client-portal/get-started",
+    "captured_utc": "2026-12-11T20:39:27.860Z",
+    "mode": "Existing signed-in QA browser",
+    "used_by": []
+  },
+  "client-guide-explore-industry-context": {
+    "file": "docs/assets/screenshots/v279/client-guide-explore-industry-context.jpg",
+    "source_origin": "https://demo.schema-qa.vesselscale.com",
+    "source_path": "/account/00000000-0000-0000-0000-000000000003/client-portal/get-started",
+    "captured_utc": "2026-12-11T20:40:01.145Z",
+    "mode": "Existing signed-in QA browser",
+    "used_by": []
+  },
+  "client-guide-explore-your-dashboard": {
+    "file": "docs/assets/screenshots/v279/client-guide-explore-your-dashboard.jpg",
+    "source_origin": "https://demo.schema-qa.vesselscale.com",
+    "source_path": "/account/00000000-0000-0000-0000-000000000003/client-portal/get-started",
+    "captured_utc": "2026-12-11T20:39:49.100Z",
+    "mode": "Existing signed-in QA browser",
+    "used_by": []
+  },
+  "client-guide-find-an-assessment": {
+    "file": "docs/assets/screenshots/v279/client-guide-find-an-assessment.jpg",
+    "source_origin": "https://demo.schema-qa.vesselscale.com",
+    "source_path": "/account/00000000-0000-0000-0000-000000000003/client-portal/get-started",
+    "captured_utc": "2026-12-11T20:39:22.003Z",
+    "mode": "Existing signed-in QA browser",
+    "used_by": []
+  },
+  "client-guide-follow-up-on-your-actions": {
+    "file": "docs/assets/screenshots/v279/client-guide-follow-up-on-your-actions.jpg",
+    "source_origin": "https://demo.schema-qa.vesselscale.com",
+    "source_path": "/account/00000000-0000-0000-0000-000000000003/client-portal/get-started",
+    "captured_utc": "2026-12-11T20:39:55.192Z",
+    "mode": "Existing signed-in QA browser",
+    "used_by": []
+  },
+  "client-guide-review-your-account": {
+    "file": "docs/assets/screenshots/v279/client-guide-review-your-account.jpg",
+    "source_origin": "https://demo.schema-qa.vesselscale.com",
+    "source_path": "/account/00000000-0000-0000-0000-000000000003/client-portal/get-started",
+    "captured_utc": "2026-12-11T20:39:38.325Z",
+    "mode": "Existing signed-in QA browser",
+    "used_by": []
+  },
+  "client-guide-review-your-results": {
+    "file": "docs/assets/screenshots/v279/client-guide-review-your-results.jpg",
+    "source_origin": "https://demo.schema-qa.vesselscale.com",
+    "source_path": "/account/00000000-0000-0000-0000-000000000003/client-portal/get-started",
+    "captured_utc": "2026-12-11T20:39:32.968Z",
+    "mode": "Existing signed-in QA browser",
+    "used_by": []
+  },
+  "client-guide-start-your-assessment": {
+    "file": "docs/assets/screenshots/v279/client-guide-start-your-assessment.jpg",
+    "source_origin": "https://demo.schema-qa.vesselscale.com",
+    "source_path": "/account/00000000-0000-0000-0000-000000000003/client-portal/get-started",
+    "captured_utc": "2026-12-11T20:39:43.521Z",
+    "mode": "Existing signed-in QA browser",
+    "used_by": []
+  },
+  "client-library": {
+    "file": "docs/assets/screenshots/v279/client-library.jpg",
+    "source_origin": "https://demo.schema-qa.vesselscale.com",
+    "source_path": "/account/00000000-0000-0000-0000-000000000003/client-portal/client-assessments",
+    "captured_utc": "2026-12-11T20:34:11.670Z",
+    "mode": "Existing signed-in QA browser",
+    "used_by": [
+      "docs/client-portal/library.md"
+    ]
+  },
+  "client-portal-question-settings": {
+    "file": "docs/assets/screenshots/v279/client-portal-question-settings.jpg",
+    "source_origin": "https://demo.schema-qa.vesselscale.com",
+    "source_path": "/account/00000000-0000-0000-0000-000000000003",
+    "captured_utc": "2026-12-11T20:40:20.174Z",
+    "mode": "Existing signed-in QA browser",
+    "used_by": [
+      "docs/accounts/details.md",
+      "docs/client-portal/ae-notes.md"
+    ]
+  },
+  "getting-started": {
+    "file": "docs/assets/screenshots/v279/getting-started.png",
+    "source_origin": "https://demo.schema-qa.vesselscale.com",
+    "source_path": "/get-started",
+    "captured_utc": "2026-12-11T20:31:14.156575+00:00",
+    "viewport": {
+      "width": 1440,
+      "height": 1000
+    },
+    "used_by": [
+      "docs/index.md",
+      "docs/getting-started/index.md"
+    ]
+  },
+  "getting-started-deliver": {
+    "file": "docs/assets/screenshots/v279/getting-started-deliver.png",
+    "source_origin": "https://demo.schema-qa.vesselscale.com",
+    "source_path": "/get-started",
+    "captured_utc": "2026-12-11T20:31:38.754635+00:00",
+    "viewport": {
+      "width": 1440,
+      "height": 1000
+    },
+    "used_by": [
+      "docs/getting-started/index.md"
+    ]
+  },
+  "guide-add-an-account": {
+    "file": "docs/assets/screenshots/v279/guide-add-an-account.png",
+    "source_origin": "https://demo.schema-qa.vesselscale.com",
+    "source_path": "/get-started",
+    "captured_utc": "2026-12-11T20:31:16.204161+00:00",
+    "viewport": {
+      "width": 1440,
+      "height": 1000
+    },
+    "used_by": [
+      "docs/getting-started/before-you-begin/add-account.md"
+    ]
+  },
+  "guide-assign-an-assessment": {
+    "file": "docs/assets/screenshots/v279/guide-assign-an-assessment.png",
+    "source_origin": "https://demo.schema-qa.vesselscale.com",
+    "source_path": "/get-started",
+    "captured_utc": "2026-12-11T20:31:20.853992+00:00",
+    "viewport": {
+      "width": 1440,
+      "height": 1000
+    },
+    "used_by": [
+      "docs/getting-started/workflow/step-1-assign.md"
+    ]
+  },
+  "guide-build-your-report": {
+    "file": "docs/assets/screenshots/v279/guide-build-your-report.png",
+    "source_origin": "https://demo.schema-qa.vesselscale.com",
+    "source_path": "/get-started",
+    "captured_utc": "2026-12-11T20:31:25.471344+00:00",
+    "viewport": {
+      "width": 1440,
+      "height": 1000
+    },
+    "used_by": [
+      "docs/getting-started/workflow/step-4-build-report.md"
+    ]
+  },
+  "guide-deliver-to-respondents": {
+    "file": "docs/assets/screenshots/v279/guide-deliver-to-respondents.png",
+    "source_origin": "https://demo.schema-qa.vesselscale.com",
+    "source_path": "/get-started",
+    "captured_utc": "2026-12-11T20:31:23.176285+00:00",
+    "viewport": {
+      "width": 1440,
+      "height": 1000
+    },
+    "used_by": [
+      "docs/getting-started/workflow/step-3-deliver.md"
+    ]
+  },
+  "guide-design-an-assessment": {
+    "file": "docs/assets/screenshots/v279/guide-design-an-assessment.png",
+    "source_origin": "https://demo.schema-qa.vesselscale.com",
+    "source_path": "/get-started",
+    "captured_utc": "2026-12-11T20:31:18.564293+00:00",
+    "viewport": {
+      "width": 1440,
+      "height": 1000
+    },
+    "used_by": [
+      "docs/getting-started/before-you-begin/design-assessment.md"
+    ]
+  },
+  "guide-explore-the-client-portal": {
+    "file": "docs/assets/screenshots/v279/guide-explore-the-client-portal.png",
+    "source_origin": "https://demo.schema-qa.vesselscale.com",
+    "source_path": "/get-started",
+    "captured_utc": "2026-12-11T20:31:32.373630+00:00",
+    "viewport": {
+      "width": 1440,
+      "height": 1000
+    },
+    "used_by": []
+  },
+  "guide-explore-your-dashboard": {
+    "file": "docs/assets/screenshots/v279/guide-explore-your-dashboard.png",
+    "source_origin": "https://demo.schema-qa.vesselscale.com",
+    "source_path": "/get-started",
+    "captured_utc": "2026-12-11T20:31:30.090512+00:00",
+    "viewport": {
+      "width": 1440,
+      "height": 1000
+    },
+    "used_by": []
+  },
+  "guide-share-the-results": {
+    "file": "docs/assets/screenshots/v279/guide-share-the-results.png",
+    "source_origin": "https://demo.schema-qa.vesselscale.com",
+    "source_path": "/get-started",
+    "captured_utc": "2026-12-11T20:31:27.793089+00:00",
+    "viewport": {
+      "width": 1440,
+      "height": 1000
+    },
+    "used_by": [
+      "docs/getting-started/workflow/step-5-provide-results.md"
+    ]
+  },
+  "guide-track-and-measure-impact": {
+    "file": "docs/assets/screenshots/v279/guide-track-and-measure-impact.png",
+    "source_origin": "https://demo.schema-qa.vesselscale.com",
+    "source_path": "/get-started",
+    "captured_utc": "2026-12-11T20:31:36.989655+00:00",
+    "viewport": {
+      "width": 1440,
+      "height": 1000
+    },
+    "used_by": []
+  },
+  "guide-understand-your-ecosystem": {
+    "file": "docs/assets/screenshots/v279/guide-understand-your-ecosystem.png",
+    "source_origin": "https://demo.schema-qa.vesselscale.com",
+    "source_path": "/get-started",
+    "captured_utc": "2026-12-11T20:31:34.680580+00:00",
+    "viewport": {
+      "width": 1440,
+      "height": 1000
+    },
+    "used_by": []
+  },
+  "industry-average-period": {
+    "file": "docs/assets/screenshots/v279/industry-average-period.jpg",
+    "source_origin": "https://demo.schema-qa.vesselscale.com",
+    "source_path": "/evaluation-assessment-detail/7a228c45-98ba-45f8-b0ba-5503d7beacfb/edit",
+    "captured_utc": "2026-12-11T20:37:04.604Z",
+    "mode": "Existing signed-in QA browser",
+    "used_by": [
+      "docs/assessments/scoring.md"
+    ]
+  },
+  "intake-destination-accounts": {
+    "file": "docs/assets/screenshots/v279/intake-destination-accounts.jpg",
+    "source_origin": "https://demo.schema-qa.vesselscale.com",
+    "source_path": "/account/intake-form/a9e8ec6e-851c-499b-888e-99553ced42e4",
+    "captured_utc": "2026-12-11T20:40:42.725Z",
+    "mode": "Existing signed-in QA browser",
+    "used_by": [
+      "docs/settings/intake-forms.md"
+    ]
+  },
+  "intake-forms": {
+    "file": "docs/assets/screenshots/v279/intake-forms.jpg",
+    "source_origin": "https://demo.schema-qa.vesselscale.com",
+    "source_path": "/account/intake-form",
+    "captured_utc": "2026-12-11T20:40:27.298Z",
+    "mode": "Existing signed-in QA browser",
+    "used_by": []
+  },
+  "questionnaire-preview-options": {
+    "file": "docs/assets/screenshots/v279/questionnaire-preview-options.jpg",
+    "source_origin": "https://demo.schema-qa.vesselscale.com",
+    "source_path": "/preview/aa00c4b8-080d-495e-8a66-2b6885381bc4",
+    "captured_utc": "2026-12-11T20:34:28.363Z",
+    "mode": "Public questionnaire preview",
+    "used_by": [
+      "docs/library/preview.md"
+    ]
+  },
+  "questionnaire-sections": {
+    "file": "docs/assets/screenshots/v279/questionnaire-sections.jpg",
+    "source_origin": "https://demo.schema-qa.vesselscale.com",
+    "source_path": "/preview/aa00c4b8-080d-495e-8a66-2b6885381bc4",
+    "captured_utc": "2026-12-11T20:34:36.970Z",
+    "mode": "Public questionnaire preview",
+    "used_by": []
+  },
+  "questionnaire-single-question": {
+    "file": "docs/assets/screenshots/v279/questionnaire-single-question.jpg",
+    "source_origin": "https://demo.schema-qa.vesselscale.com",
+    "source_path": "/preview/aa00c4b8-080d-495e-8a66-2b6885381bc4",
+    "captured_utc": "2026-12-11T20:34:42.029Z",
+    "mode": "Public questionnaire preview",
+    "used_by": [
+      "docs/library/preview.md"
+    ]
+  },
+  "report-builder": {
+    "file": "docs/assets/screenshots/v279/report-builder.jpg",
+    "source_origin": "https://demo.schema-qa.vesselscale.com",
+    "source_path": "/evaluation-assessment-detail/bd3f6a72-1207-47f9-8cae-dd3394fdd4d4",
+    "captured_utc": "2026-12-11T20:38:07.926Z",
+    "mode": "Existing signed-in QA browser",
+    "used_by": [
+      "docs/assessments/report-builder.md"
+    ]
+  },
+  "report-content-settings": {
+    "file": "docs/assets/screenshots/v279/report-content-settings.jpg",
+    "source_origin": "https://demo.schema-qa.vesselscale.com",
+    "source_path": "/evaluation-assessment-list/reports/3e707ee3-2198-463d-a5a6-03b29559cbe9",
+    "captured_utc": "2026-12-11T20:36:11.489Z",
+    "mode": "Existing signed-in QA browser",
+    "used_by": [
+      "docs/settings/web-reports.md"
+    ]
+  },
+  "reports": {
+    "file": "docs/assets/screenshots/v279/reports.jpg",
+    "source_origin": "https://demo.schema-qa.vesselscale.com",
+    "source_path": "/evaluation-assessment-list/reports",
+    "captured_utc": "2026-12-11T20:35:21.748Z",
+    "mode": "Existing signed-in QA browser",
+    "used_by": []
+  },
+  "share-report": {
+    "file": "docs/assets/screenshots/v279/share-report.jpg",
+    "source_origin": "https://demo.schema-qa.vesselscale.com",
+    "source_path": "/evaluation-assessment-detail/bd3f6a72-1207-47f9-8cae-dd3394fdd4d4",
+    "captured_utc": "2026-12-11T20:38:01.508Z",
+    "mode": "Existing signed-in QA browser",
+    "used_by": [
+      "docs/getting-started/workflow/step-5-provide-results.md"
+    ]
+  },
+  "web-report-preview": {
+    "file": "docs/assets/screenshots/v279/web-report-preview.jpg",
+    "source_origin": "https://demo.schema-qa.vesselscale.com",
+    "source_path": "/evaluation-assessment-list/reports/3e707ee3-2198-463d-a5a6-03b29559cbe9",
+    "captured_utc": "2026-12-11T20:35:48.802Z",
+    "mode": "Existing signed-in QA browser",
+    "used_by": []
+  }
+}

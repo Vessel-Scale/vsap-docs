@@ -24,3 +24,22 @@ In **Account → Reports**, review enabled entries for the individual assessment
 When a client cannot respond, check assessment status and dates. When a report is missing, check that the correct template is active, matches the assessment type, and is enabled for the relevant assessment/account. A published template alone does not make every report available.
 
 [Client Getting Started](getting-started.md) · [Account details](../accounts/details.md) · [Web report settings](../settings/web-reports.md) · [Permissions](../settings/permissions.md)
+
+## Verify v2.79 client results
+
+Enter through the account’s **View as Client** action and check the refreshed Getting Started cards and contextual help. Review the client Library, its assessment history, the assessment-specific report access switches and any Responses vs. industry card. A staff preview retains staff permissions; it does not grant access to client-private assessments or prove every control is editable by a client login.
+
+Report Builder editing is available to clients for their own client-created assessments; staff-created assessments remain read-only. Compare the saved report, enabled content switches and generated PDF version before handing over a report link.
+
+## Choose client portal comparison questions
+
+Open an account and choose **Client portal questions**. Select the assessment type, then choose the scope:
+
+- **All accounts (default)** sets the default question list for that type.
+- **This account only** sets an override for the selected account.
+
+Add questions from Available questions, remove unwanted entries from Shown to clients, and use the up/down controls to order them. Use **Save** and confirm the result. **Show all questions** resets the global list; **Reset to default** returns an account to the default selection. An empty saved selection means all questions are shown, not none.
+
+![Client portal comparison question configuration](../assets/screenshots/v279/client-portal-question-settings.jpg)
+
+This chooses the question list for the client portal comparison. It does not remove questions from the questionnaire or turn on industry comparisons. Enable **Show industry average by question in the client portal** on the relevant assessment/type separately, then check the result through View as Client. Report industry periods and sections are configured separately.

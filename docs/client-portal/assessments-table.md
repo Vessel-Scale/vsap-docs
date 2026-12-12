@@ -7,7 +7,7 @@ tags:
 
 Open **Assessments** in the Client Portal to see assessments assigned to your organization and those your account has created. Search by name and filter by status to find the right work.
 
-![Client assessment list with available actions](../assets/screenshots/v275/client-assessments.png)
+![Client assessment list with available actions](../assets/screenshots/v279/client-assessments.jpg)
 
 ## Respond or manage
 
@@ -48,3 +48,11 @@ First, test the complete flow with a non-production assessment on the browser an
 
 !!! note "Draft storage is not submission"
     Local browser storage can preserve draft work, but it is not a submitted response and does not guarantee that a closed page will reopen offline. The full offline scenario has not been verified in this documentation refresh. Contact your assessment owner if the test fails.
+
+## Updated assessment workspace
+
+The detail workspace uses **Summary**, **Report Builder** and **Actions**. Report Builder requires Results Review or Closed status and received responses; Actions becomes available after closure. Clients can edit analysis for assessments they created themselves. Assessments created by staff remain read-only for clients.
+
+Your saved presentation settings control one-question or section-based questionnaires. Complete required applicable questions and submit; a questionnaire preview does not collect a response. Report access, included text/unscored responses, evidence and industry comparisons depend on the configuration for your assessment.
+
+When opening a shared report, Print either opens browser printing or starts AI PDF generation in a new tab, depending on that report’s setting. A previously generated PDF represents the saved content at generation time.

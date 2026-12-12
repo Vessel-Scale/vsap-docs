@@ -7,9 +7,9 @@ tags:
 
 Start your assessment, share links, and follow response progress. Use an anonymous link or personalized invitations, then move to Results Review when collection is complete.
 
-![Deliver to respondents guide in Getting Started](../../assets/screenshots/v275/guide-deliver-to-respondents.png)
+![Deliver to respondents guide in Getting Started](../../assets/screenshots/v279/guide-deliver-to-respondents.png)
 
-Open **Getting Started** in the application and select this card to read its guide. Use the action button to continue to the relevant workspace. Available actions depend on your role and enabled features.
+Open **Getting Started** in the application and select **Show me how** on this card to read its guide. Use the action button to continue to the relevant workspace. Available actions depend on your role and enabled features.
 
 ## Start the assessment
 
@@ -31,6 +31,12 @@ Check response counts, individual recipient progress, and completion status in t
 
 When collection is finished, move the assessment to Results Review so you can analyze the responses and build your report.
 
+
+## Preview links and live response links
+
+A shared Library preview is for inspecting questions. Use the assigned assessment’s respondent links to collect submissions. Test the saved one-question or section layout and conditional path before sending invitations. Keep personalized links intact for returning respondents.
+
+Target Responses is optional. Without a target, follow the Started and Received counts. Once collection is finished, move to Results Review; **Report Builder** requires this status (or Closed) and at least one received response.
 
 ## Continue
 

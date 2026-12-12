@@ -7,9 +7,9 @@ tags:
 
 Give each client organization a home for its assessments and results. Add business details and contacts yourself, or share an intake form so organizations can enter their own information.
 
-![Add an account guide in Getting Started](../../assets/screenshots/v275/guide-add-an-account.png)
+![Add an account guide in Getting Started](../../assets/screenshots/v279/guide-add-an-account.png)
 
-Open **Getting Started** in the application and select this card to read its guide. Use the action button to continue to the relevant workspace. Available actions depend on your role and enabled features.
+Open **Getting Started** in the application and select **Show me how** on this card to read its guide. Use the action button to continue to the relevant workspace. Available actions depend on your role and enabled features.
 
 ## What can an account represent?
 
@@ -36,6 +36,10 @@ Intake forms can collect account details only, or optionally create an assessmen
 
 Share an existing intake form to copy its public link, or create a new form to customize the questions, branding, and assessment options.
 
+
+## Individual intake and destination accounts
+
+Intake can also collect individual participants under existing accounts. Enable **Assign assessment to specific accounts** and configure **Destination accounts**. Each submitted response is sent to every configured account, with independent assessments for those accounts; the participant does not choose the routing. Check the destination list and contact requirements before sharing. This differs from the company intake path that creates or finds a business account. See [Intake Forms](../../settings/intake-forms.md#individual-intake-and-existing-accounts).
 
 ## Continue
 

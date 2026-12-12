@@ -361,7 +361,7 @@ Use **Assessments → Library**, **Assessments → Reports**, and **Accounts →
 
 1. Open the assessment and choose **Build Report**.
 2. Review each category and write your findings, recommendations, and Plan of Action.
-3. Select **Save Notes** and confirm success before leaving.
+3. Select **Save Changes** and confirm success before leaving.
 
 Notes require an explicit save. Edit the reusable report design separately under **Assessments → Reports**. See [Report Builder](assessments/report-builder.md).
 
@@ -451,3 +451,23 @@ First, test the complete flow with a non-production assessment on the browser an
 1. **Save pending edits** before navigating away.
 2. **Single-click** the sidebar section to restore its last visited page, including an editor.
 3. **Double-click** the section to return to its root/list page instead.
+
+## Why is Report Builder disabled?
+
+It requires an assessment in Results Review or Closed with at least one received response. Started drafts do not count. Move out of collection when appropriate and check the Received count. See [Assessment Details](assessments/details.md).
+
+## Does changing a questionnaire preview switch change the live assessment?
+
+No. Preview switches are temporary. Save the corresponding template or assigned assessment delivery settings separately. [Preview options](library/preview.md) explains the on/off behavior and public preview sharing.
+
+## Why does Print generate a document instead of opening browser printing?
+
+The report has Enable AI PDF on. Off uses the browser print dialog; on generates an AI-designed PDF in a new tab. Your browser’s own Print command is separate. See [PDF Reports](assessments/pdf-reports.md).
+
+## Why are text answers or unscored responses missing from a report?
+
+Check Show text responses and Include Unscored Question Responses separately in the reusable report settings. The first controls full text answers; the second controls non-text unscored questions. Check the template and saved report you are viewing. See [Web Reports](settings/web-reports.md).
+
+## Are report industry averages and the client question comparison the same switch?
+
+No. Industry average period controls report comparisons. Show industry average by question in the client portal is a separate opt-in. Missing or suppressed comparison data is not zero. See [Scoring](assessments/scoring.md#industry-averages).

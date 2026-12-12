@@ -23,3 +23,5 @@ Edit drafts freely and preview the respondent experience before publishing. Publ
 The **Client** visibility control determines whether an eligible published top-level template appears in the client Library. The staff Library, Shared Template Library, and client Library are separate catalogs.
 
 [Template list](list.md) · [Create](create.md) · [Edit and preview](edit.md) · [Question types](question-types.md) · [Scoring](scoring.md) · [Icons](editing-icons.md)
+
+[Questionnaire preview options and public sharing](preview.md) explains one-question display, all-sections display, exploration mode and the difference between preview links and response links.
