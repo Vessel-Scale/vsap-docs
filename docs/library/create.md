@@ -16,7 +16,7 @@ Open **Get Started → Design an assessment** or **Assessments → Library**. St
 4. Organize categories and questions, choose response types, and configure scoring and feedback.
 5. Where enabled, choose the evidence default and opt into conditional authoring when you need follow-up questions or visibility rules.
 6. Preview the full questionnaire and test relevant answer paths.
-7. Save the draft and confirm the saved state, then publish when ready for reuse.
+7. Save your draft, then publish it when it’s ready to use.
 
 AI Creator can help draft or refine content where enabled. Review its proposed questions, scoring, and suggestions before publishing. For a first rollout, work with the Vessel team to choose a template and align the recommendations with your services and expertise.
 
@@ -38,12 +38,12 @@ Feedback can be requested at **assessment**, **category**, or **question** level
 
 Choose **Copy AI Instructions** in the creator panel and provide those instructions, the current exported YAML, and your request to the external agent. Ask for complete import-ready YAML that retains unrelated content. Do not paste external YAML into internal chat expecting an import: use the supported YAML import workflow. Preview and validate the imported draft before publishing.
 
-External instructions describe YAML authoring; the internal creator uses editor actions. They share content and scoring principles but their output formats are different. Re-copy instructions when returning to an older conversation with an external agent.
+Copy the instructions again when you return to an older AI conversation, so the assistant has the latest import requirements.
 
-### Get reliable results with smaller models
+### Get useful AI drafts
 
 - Give one bounded task per message and specify an explicit question or feedback count.
-- Supply the current YAML for external edits; the internal creator receives the current authoring state, including existing feedback.
+- When using an assistant outside the editor, include your latest YAML export so it can work with your existing questions and feedback.
 - Ask to preserve unrelated content and review the actual fields, not just the chat’s success message.
 - Check answer choices for gaps/overlap, question types, scoring direction, feedback level, and any conditional paths.
 - If an edit is missed, restate the exact field or level. Avoid asking the agent to regenerate everything to repair one field.

@@ -11,7 +11,7 @@ Open **Assessments** in the Client Portal to see assessments assigned to your or
 
 ## Respond or manage
 
-Use **Take Assessment** when available to answer the questionnaire. Follow the questions and submit when complete. Retain the personalized invitation or resume link when returning to an open assessment so your respondent identity stays attached.
+Use **Take Assessment** when available to answer the questionnaire. Follow the questions and submit when complete. Keep your invitation link and use it to return to an unfinished response.
 
 For an assessment you created yourself, use **View / Edit** when offered to check its title, dates, privacy, and response options. Use **Copy Link** or the available sharing controls to invite colleagues. Check the response window before inviting people. Contact your account executive to change an assessment they assigned.
 
@@ -24,7 +24,7 @@ For an assessment you created yourself, use **View / Edit** when offered to chec
 | Results Review | Responses and recommendations are being reviewed. |
 | Closed | Finalized results and reports can be available according to access settings. |
 
-Report and response buttons depend on status, permissions, and configuration. For grouped assessments, inspect child names, status, and response counts to understand which part needs attention.
+The actions you can take depend on the assessment’s status and your access. If it includes several related assessments, check each one’s name, status, and response count to see what needs attention.
 
 ## Evidence and results
 
@@ -47,12 +47,12 @@ First, test the complete flow with a non-production assessment on the browser an
 7. Select **Submit** and confirm that submission succeeds.
 
 !!! note "Draft storage is not submission"
-    Local browser storage can preserve draft work, but it is not a submitted response and does not guarantee that a closed page will reopen offline. The full offline scenario has not been verified in this documentation refresh. Contact your assessment owner if the test fails.
+    Local browser storage can preserve draft work, but it is not a submitted response and does not guarantee that a closed page will reopen offline. Keep the questionnaire open and reconnect before submitting. If you can’t continue, contact your assessment owner.
 
-## Updated assessment workspace
+## Review your assessment
 
-The detail workspace uses **Summary**, **Report Builder** and **Actions**. Report Builder requires Results Review or Closed status and received responses; Actions becomes available after closure. Clients can edit analysis for assessments they created themselves. Assessments created by staff remain read-only for clients.
+Open **Summary** to follow response progress. Once the assessment is in **Results Review** or **Closed** and has submitted responses, use **Report Builder** to review findings. You can edit findings for assessments you created; assessments created by staff are read-only. After closure, use **Actions** to follow up.
 
-Your saved presentation settings control one-question or section-based questionnaires. Complete required applicable questions and submit; a questionnaire preview does not collect a response. Report access, included text/unscored responses, evidence and industry comparisons depend on the configuration for your assessment.
+Your assessment’s settings determine its question layout and which responses, evidence, and comparisons appear in the report. Ask your account executive if something you expect to see is missing.
 
-When opening a shared report, Print either opens browser printing or starts AI PDF generation in a new tab, depending on that report’s setting. A previously generated PDF represents the saved content at generation time.
+Use **Print** to print or save the report through your browser. If you see **PDF** instead, it generates a document in a new tab. A saved PDF won’t include later report changes until you generate a new one.

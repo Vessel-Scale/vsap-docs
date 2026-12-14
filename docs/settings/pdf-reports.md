@@ -10,7 +10,7 @@ PDF output is configured through **web report templates** in **Assessments → R
 ## Choose the output method
 
 - **Browser printing** is the default. Readers use Print or their browser’s Print command and choose Save as PDF.
-- **AI PDF** requires an explicit opt-in in that report’s settings. Configure the available density and detail options, then generate a PDF from the report’s controls.
+- To use **AI PDF**, turn it on in the report’s settings, choose the layout and level of detail, then generate a PDF from the report.
 
 Check branding, cover sections, and table-of-contents options in the report template. Detailed contents subheadings can be enabled separately; readers can expand or collapse detailed entries when present.
 
@@ -20,7 +20,7 @@ Preview with the intended assessment and verify the organization’s identity, s
 
 For client access, use **Account → Reports** and check the report entry for the specific assessment. A reusable template and a generated PDF are different: changing a template does not rewrite a PDF that has already been generated.
 
-The legacy PDF template editor has been retired. Use [Web Reports](web-reports.md) for design and [PDF Reports](../assessments/pdf-reports.md) for generation and sharing.
+Use [Web Reports](web-reports.md) to design your report and [PDF Reports](../assessments/pdf-reports.md) to create and share a PDF.
 
 ## Enable AI PDF: on versus off
 

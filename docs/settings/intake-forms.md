@@ -310,8 +310,10 @@ If something prevents the form from completing, an error message is shown. The v
 
 ![Assign assessment to specific accounts and destination routing](../assets/screenshots/v279/intake-destination-accounts.jpg)
 
-**Assign assessment to specific accounts** sends each individual response to every **Destination account** configured by an administrator. Select at least one account in the settings; type to search the account picker. Participants do not select or change the routing. The platform creates independent assessments for the configured accounts, receives one response and moves the assessments to Results Review. No account user is created.
+Turn on **Assign assessment to specific accounts** to collect an individual’s response for accounts you choose. Search for and select at least one **Destination account**. Each submission creates a separate assessment for each selected account, adds the response, and moves those assessments to **Results Review**. Participants don’t choose the destination accounts, and submitting the form doesn’t create a user login.
 
-Review contact naming and required fields. Email can be optional in this mode; when supplied it must still be valid. The standard company intake path requires email. If the assessment naming template uses the contact email, make email required. Contact name fields can personalize the assessment name. Preview the form’s enabled pages for this path rather than assuming the company lookup and new-company workflow applies. Keep the original company intake path for forms intended to create or identify business accounts.
+Choose which contact fields to require and how to name the assessments. Email can be optional for individual intake, but make it required if you use it in the assessment name. You can also use contact names to personalize assessment names. Preview the form before sharing it.
+
+For forms that create or look up a business account, use company intake instead; that option requires an email address.
 
 If Create Assessment is enabled, confirm the selected assessment type and redirect behavior as well as the destination account before distributing the public form link.

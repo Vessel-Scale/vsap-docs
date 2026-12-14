@@ -27,6 +27,6 @@ Client-private assessments remain hidden from ordinary admin and AE views. Accou
 
 [Assign an assessment](create.md) · [Assessment details](details.md) · [Get Started](../getting-started/index.md) · [Library](../library/index.md)
 
-## Current assessment workspace
+## Manage an assessment
 
-Use **Summary** for workflow and participation, **Report Builder** for scores, findings and saved report previews, and **Actions** after closure. See [Assessment Details](details.md), [Report Builder](report-builder.md), [assessor scoring and industry averages](scoring.md), and [PDF on/off behavior](pdf-reports.md).
+Use **Summary** for workflow and participation, **Report Builder** for scores, findings and saved report previews, and **Actions** after closure. See [Assessment Details](details.md), [Report Builder](report-builder.md), [assessor scoring and industry averages](scoring.md), and [creating PDFs](pdf-reports.md).

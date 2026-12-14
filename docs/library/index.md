@@ -18,9 +18,9 @@ Use **Design Assessment** to build your own template, or **Import** for supporte
 
 ## Manage the lifecycle
 
-Edit drafts freely and preview the respondent experience before publishing. Published text can be updated through the text-only editor, while scores, ordering, and structure are locked. Use the appropriate draft/version workflow for structural changes. Publishing a template makes it reusable; it does not start a client’s response collection.
+Edit drafts freely and preview the respondent experience before publishing. Published text can be updated through the text-only editor, while scores, ordering, and structure are locked. To change questions, scoring, or structure, create a new draft. Publishing a template makes it reusable; it does not start a client’s response collection.
 
-The **Client** visibility control determines whether an eligible published top-level template appears in the client Library. The staff Library, Shared Template Library, and client Library are separate catalogs.
+Turn on **Client** visibility to let clients start their own assessments from an eligible published template. A template in your staff Library or the Shared Template Library won’t appear for clients until it’s made available to them.
 
 [Template list](list.md) · [Create](create.md) · [Edit and preview](edit.md) · [Question types](question-types.md) · [Scoring](scoring.md) · [Icons](editing-icons.md)
 

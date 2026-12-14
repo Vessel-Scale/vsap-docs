@@ -9,7 +9,7 @@ Combine a reusable web report template with findings and recommendations from ea
 
 ![Build your report guide in Get Started](../../assets/screenshots/v279/guide-build-your-report.png)
 
-Open **Get Started** in the application and select **Show me how** on this card to read its guide. Use the action button to continue to the relevant workspace. Available actions depend on your role and enabled features.
+Open the assessment and choose **Report Builder**.
 
 ## Web report template: reusable content
 
@@ -31,13 +31,13 @@ Where enabled, AI smart suggestions can help draft category findings and recomme
 Save your notes and recommendations, then preview the assessment using your chosen web report template. The report combines the template’s reusable introduction, methodology, and about content with this assessment’s scores, analysis, recommendations, and Plan of Action.
 
 
-## Current Report Builder workflow
+## Save and preview your report
 
-Open **Assessment Details → Report Builder**, choose the report template and navigate its sections in the sidebar. The tab becomes available in Results Review or Closed with received responses. It replaces the former Analysis tab.
+Choose a report template and use the sidebar to move between sections. Report Builder is available in **Results Review** or **Closed**, once at least one response has been submitted.
 
-Review response distributions and evidence, edit assessment-specific findings, check assessor scores if enabled, and build the Plan of Action. Smart Solutions supports reviewing proposed edits alongside a conversation. After the initial Save and apply, later chat edits enter report drafts and still need **Save Changes**.
+If you use **Smart Solutions**, review its suggestions and choose **Save and apply**. You can continue refining them in chat; save those later edits with **Save Changes** in Report Builder.
 
-Save before using the final preview or link. If the preview warns about drafts, **Save & Preview** includes your changes; **Preview Saved Report** uses the previously saved content. Check text responses, unscored questions, evidence and industry sections against the report template’s settings. See the [complete Report Builder reference](../../assessments/report-builder.md).
+Choose **Save Changes** before sharing. If you have unsaved edits when opening a preview, choose **Save & Preview** to include them or **Preview Saved Report** to view the last saved report. Check that the report includes the responses, evidence, and industry comparisons you want your client to see. See [Report Builder](../../assessments/report-builder.md) for details.
 
 ## Continue
 

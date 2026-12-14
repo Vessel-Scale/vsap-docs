@@ -20,20 +20,20 @@ Open **Preview options** in the preview sidebar or menu on smaller screens.
 | Show all sections on one page | Shows all applicable sections together without section tabs. Available when one-question mode is off. | Uses section navigation. |
 | Explore all questions (allow skipping) | Displays all authored questions and makes answers optional in this preview. Useful for inspecting content. | Enforces conditional visibility and required answers. Use this to test the intended respondent path. |
 
-These switches apply only to the current preview. To deliver the chosen experience, save the corresponding presentation settings on the template or assigned assessment. Do not assume a preview toggle changes a live questionnaire.
+These choices only affect your preview. To change what respondents see, save the presentation settings on the template or assigned assessment.
 
-For conditional assessments, test with Explore all questions turned **off** and try both matching and nonmatching answers. Check required fields, evidence, organization context and back/next navigation. One-question mode shows the applicable question path; exploration mode is a content inspection tool.
+To test conditional questions, turn **Explore all questions** off and try answers that show and hide the follow-up questions. Check required answers, evidence uploads, and the back/next buttons.
 
 ![One question at a time enabled](../assets/screenshots/v279/questionnaire-single-question.jpg)
 
 ## Public preview sharing
 
-Use **Share** where offered to open the public preview and copy its link. It can be viewed without an account login, so use it for reviewing questionnaire content with collaborators. If clipboard access fails, copy the URL from the opened preview tab. Allow a new tab if your browser blocks it.
+Choose **Share** to copy a public preview link for colleagues to review the questionnaire. They can open it without signing in. If clipboard access fails, copy the URL from the opened preview tab. Allow a new tab if your browser blocks it.
 
 The preview link is for reviewing the questionnaire. Use an assigned assessment’s anonymous or personalized respondent link when you want to collect submissions. Save authoring changes before asking someone to review the current template.
 
-## Report previews are different
+## Preview a results report
 
-A questionnaire preview tests the questions and delivery layout. **Report Builder** previews the results report for an assessment. Its content controls, including text answers, unscored responses, evidence and industry comparisons, are described in [Web Reports](../settings/web-reports.md). One-question display is a questionnaire option.
+To see how a client’s results will look, open **Report Builder** for their assessment. See [Web Reports](../settings/web-reports.md) to choose whether the report includes text answers, unscored responses, evidence, and industry comparisons.
 
 [Edit a template](edit.md) · [Conditional Logic](conditional-logic.md) · [Deliver to respondents](../getting-started/workflow/step-3-deliver.md)

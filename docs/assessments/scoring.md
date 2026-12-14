@@ -5,15 +5,15 @@ tags:
 
 # Read Assessment Scores
 
-Scores come from the assessment’s configured answer values, category structure, scoring method, and score ranges. The visualization displays those results; a chart style does not by itself choose the scoring method.
+An assessment’s scoring settings determine how answers contribute to category and overall scores. Use the scores alongside the responses and evidence to understand the results.
 
 ## Interpret a result
 
 Check the selected assessment and category, included responses, and the configured minimum and maximum before comparing values. Averaged and summed methods answer different questions. Normalized percentages help compare position within a configured score range; see the [Library scoring reference](../library/scoring.md) for formulas and examples.
 
-Current score views can use threshold-based bars and performance bands. Labels such as At Risk, Could Improve, and Optimal are examples; the template’s configured ranges and terminology determine the actual interpretation.
+Score charts can group results into bands such as At Risk, Could Improve, and Optimal. Check the template’s ranges and labels to understand what each band means.
 
-Missing scores remain missing data rather than zero. Deleted questions or categories should not contribute to the active result. After changing response inclusion or reviewing new responses, recheck the displayed totals and category context.
+A missing score doesn’t mean zero. After adding responses or changing which responses count toward analysis, review the updated category and overall scores.
 
 Finalized dashboard and peer comparisons exclude in-progress assessments. Use the underlying responses and evidence to explain what a score means before proposing actions.
 
@@ -32,7 +32,7 @@ Configure **Assessor Scoring → Report scores** on the assigned assessment, the
 | Assessor scores only | Uses the assessor score policy for report results. Review missing scores before sharing. |
 | Assessor category score override | Changes category totals while preserving original question scores and responses. |
 
-For question-level scoring, enter scores within each question’s configured range. Category controls let you select the respondent result, calculated assessor result or a custom category score where offered. In category override mode, select the category result directly without replacing question answers. Missing values are not a zero score or a meaningful delta. In assessor-only mode, review every required assessor score; a missing selected category score can also leave the overall report score unavailable.
+For question-level scoring, enter scores within each question’s configured range. Category controls let you select the respondent result, calculated assessor result or a custom category score where offered. In category override mode, select the category result directly without replacing question answers. If either score is missing, you can’t compare the difference between them. In assessor-only mode, review every required assessor score; a missing selected category score can also leave the overall report score unavailable.
 
 Save changes in Report Builder and review the final report. You can change the mode after closure; turning it off preserves entered assessor scores. Regenerate a PDF when saved scores change: an existing PDF is a snapshot.
 

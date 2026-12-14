@@ -24,4 +24,4 @@ If you forgot the current password, use the sign-in page’s password reset flow
 
 ## Profile photo
 
-Use the profile’s photo controls to upload or remove your contact photo where available, then confirm the saved result. Profile permissions still determine which fields you can edit.
+Open your profile to upload or remove your photo. If you can’t edit a profile field, ask your administrator for help.

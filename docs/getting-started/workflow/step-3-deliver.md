@@ -9,7 +9,7 @@ Start your assessment, share links, and follow response progress. Use an anonymo
 
 ![Deliver to respondents guide in Get Started](../../assets/screenshots/v279/guide-deliver-to-respondents.png)
 
-Open **Get Started** in the application and select **Show me how** on this card to read its guide. Use the action button to continue to the relevant workspace. Available actions depend on your role and enabled features.
+Open the assessment you want to send from **Assessments**.
 
 ## Start the assessment
 

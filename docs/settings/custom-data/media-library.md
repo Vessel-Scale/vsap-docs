@@ -10,7 +10,7 @@ tags:
 
 # Media Library
 
-Open **Settings → Custom Data → Media Library** to manage shared assets. The unified assessment and report editors also provide a **Media** sidebar so you can find images while editing. After selecting an image, inspect its preview and explicitly save the template changes you intend to retain. Respondent evidence files are handled separately on assessment questions.
+Open **Settings → Custom Data → Media Library** to manage shared assets. The unified assessment and report editors also provide a **Media** sidebar so you can find images while editing. After adding an image, preview it and save your template. Respondent evidence files are handled separately on assessment questions.
 
 Store and manage images and other media assets used across your reports, web content, and branding. Media uploaded here can be referenced in web reports, email templates, and custom content blocks.
 
@@ -111,4 +111,4 @@ Media uploaded to the library can be referenced in:
 
 ## Reusing an existing media source
 
-When an upload or import recognizes an existing source URL, the editor can reuse the media already in the library and show reuse feedback. Review the selected item and its preview before saving rather than expecting a duplicate upload.
+If an image from the same URL is already in your library, the editor can reuse it and show a confirmation. Check the selected image before saving.

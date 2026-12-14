@@ -15,7 +15,7 @@ The client **Library** contains eligible published templates marked client-visib
 
 ## Respect client privacy
 
-A client can choose **Privacy → Hide from account executives & admins** for a self-created assessment. Ordinary staff cannot see that assessment, including during View as Client. Preview retains your staff permissions; it does not impersonate a client with broader access to private work. Ask the client to review visibility when they want your help.
+Clients can choose **Privacy → Hide from account executives & admins** for assessments they create. These assessments stay hidden from ordinary staff, including in **View as Client**. If a client wants your help with private work, ask them to review its visibility setting.
 
 ## Check report access
 
@@ -27,9 +27,9 @@ When a client cannot respond, check assessment status and dates. When a report i
 
 ## Verify client results
 
-Enter through the account’s **View as Client** action and check the refreshed Get Started cards and contextual help. Review the client Library, its assessment history, the assessment-specific report access switches and any Responses vs. industry card. A staff preview retains staff permissions; it does not grant access to client-private assessments or prove every control is editable by a client login.
+Before a client review, use **View as Client** to open the account’s portal. Check that the assessment and report you plan to discuss are available. Remember that you’re still using staff permissions, so the controls you see may differ from the client’s.
 
-Report Builder editing is available to clients for their own client-created assessments; staff-created assessments remain read-only. Compare the saved report, enabled content switches and generated PDF version before handing over a report link.
+Clients can edit findings for assessments they created; assessments created by staff are read-only for clients. Save your report changes and check the report or PDF before sending its link.
 
 ## Choose client portal comparison questions
 
@@ -42,4 +42,4 @@ Add questions from Available questions, remove unwanted entries from Shown to cl
 
 ![Client portal comparison question configuration](../assets/screenshots/v279/client-portal-question-settings.jpg)
 
-This chooses the question list for the client portal comparison. It does not remove questions from the questionnaire or turn on industry comparisons. Enable **Show industry average by question in the client portal** on the relevant assessment/type separately, then check the result through View as Client. Report industry periods and sections are configured separately.
+To display these comparisons, also turn on **Show industry average by question in the client portal** on the assessment or its type. Use **View as Client** to check the result. Choosing comparison questions here won’t change the questionnaire or the report’s industry settings.

@@ -81,12 +81,12 @@ Use the **Preview** controls inside the Library editor to try sample answers and
 
 For every rule, try at least one matching and one nonmatching path. For nested groups, try combinations that change the result. Check that the right questions and categories appear and that visible questions have the expected required status. For employee size, test the configured boundaries; for NAICS, test both a matching industry and a different industry. Preview is a draft check and does not replace testing a real respondent submission.
 
-Before publishing, review the complete respondent flow. Confirm the source question appears first, hidden follow-ups are not required, and conditional requirements behave as intended. After publishing, create a test assessment and verify submission, scoring, and report behavior in your normal QA process.
+Before publishing, review the complete respondent flow. Confirm the source question appears first, hidden follow-ups are not required, and conditional requirements behave as intended. After publishing, try a test assessment from start to finish and check its scores and report before sending it to clients.
 
 ## Current limits
 
 Conditional logic currently supports question and category visibility, conditional question requirements, earlier-question answers, employee-size and employee-count context, NAICS context, and nested All/Any groups. It does not currently support calculated score conditions, a visual map of every branch, explicit jump-to-question or early-finish actions, standalone NOT/XOR groups, custom scripts, or random branching.
 
-The category preview may still show a category tab when all of its questions are hidden. Verify category navigation in a test respondent assessment as well. Preview does not prove that real submission, scoring, or reporting has been tested.
+Preview may show a category tab even when all its questions are hidden. Try a test assessment to check how respondents move between categories and submit their answers.
 
 [Edit an assessment template](edit.md) · [Question types](question-types.md) · [Scoring](scoring.md)

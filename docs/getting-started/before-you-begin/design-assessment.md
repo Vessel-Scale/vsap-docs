@@ -9,7 +9,7 @@ Start with a Vessel template, then tailor questions and recommendations to your 
 
 ![Design an assessment guide in Get Started](../../assets/screenshots/v279/guide-design-an-assessment.png)
 
-Open **Get Started** in the application and select **Show me how** on this card to read its guide. Use the action button to continue to the relevant workspace. Available actions depend on your role and enabled features.
+In **Get Started**, choose **Design an assessment** to browse templates or create your own.
 
 ## Start with the Shared Template Library
 

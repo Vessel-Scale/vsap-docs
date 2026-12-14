@@ -67,8 +67,8 @@ The published editor is **text-only**: scores, ordering, and structure are locke
 
 ## Presentation and shared previews
 
-Set the default questionnaire presentation, including one-question delivery where offered. Use rich text for category names, descriptions and question labels, then check the result in the questionnaire and report. For company-dependent rules, supply the organization context needed to test the path.
+Choose whether respondents see one question at a time or several together. Format category names, descriptions, and questions with the rich-text controls, then preview the questionnaire and report. If questions depend on company details, enter sample details when testing them.
 
-[Preview options and public sharing](preview.md) explains every preview switch, their on/off behavior and how to test conditional requirements. Preview switches are temporary; save delivery settings separately.
+Use [Preview](preview.md) to try different layouts, test follow-up questions, or share the questions with a colleague. Your preview choices won’t change the live questionnaire; save its presentation settings before sending it.
 
 Industry settings include the report’s **Industry average period** and a separate **Show industry average by question in the client portal** opt-in. See [Scoring](../assessments/scoring.md#industry-averages).

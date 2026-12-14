@@ -6,6 +6,7 @@ This file is a maintenance reference for developers and agents updating help. It
 
 - Read this file before editing help, then record the documentation changes and affected guides in the newest entry first.
 - Documentation revisions can ship independently of product releases. Aim for at least one documentation update per minor product release; identify the product release covered and label any additional documentation-only revisions within that entry.
+- Write for the person doing the task: explain what to do and what happens next. Keep editing instructions, numbering decisions, release comparisons, and verification notes in this maintenance file, not published help. Avoid repeated caveats; state a restriction where it affects the task.
 - Keep product release numbers out of published help text, headings, and link labels. Describe the current behavior directly. Internal screenshot paths and capture manifests may retain release identifiers.
 - Check Home, Get Started, navigation, screenshots, and linked guides together for consistent phases and workflow numbering. Build the site and check links before handing off changes.
 - This reference covers documentation work only. The internal user `changelog.md` in `dev-envs`, published to Confluence, remains separate and unchanged.
@@ -16,6 +17,7 @@ The entries below cover only the v2.78 and v2.79 documentation changes delivered
 
 ### Documentation revision — 2026-12-14
 
+- Reviewed the current help against the past month’s changes, especially the v2.78/v2.79 update. Removed editorial commentary about phase numbering, refreshed layouts, and documentation verification; rewrote workflow, preview, report, scoring, and client guidance around user tasks. Kept saving requirements, access restrictions, and report behavior.
 - Cropped Home’s image directly from `docs/assets/screenshots/v279/getting-started.png` to `get-started-hero.png` (1312 × 255 pixels, offset 104, 183), showing only the Prepare / Deliver / Analyze hero banner.
 - Renamed the staff page/tab and related help labels to **Get Started**, retaining existing URLs. Moved FAQ to the third tab, after Home and Get Started.
 - Removed client Get Started links from staff Home and placed a compact hero-banner crop of the staff Get Started screenshot directly below Home’s primary guide link. The full screenshot remains in the Get Started guide.

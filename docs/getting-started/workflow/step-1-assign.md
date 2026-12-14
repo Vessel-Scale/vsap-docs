@@ -9,7 +9,7 @@ Choose an account and template, then plan dates, recipients, and response option
 
 ![Assign an assessment guide in Get Started](../../assets/screenshots/v279/guide-assign-an-assessment.png)
 
-Open **Get Started** in the application and select **Show me how** on this card to read its guide. Use the action button to continue to the relevant workspace. Available actions depend on your role and enabled features.
+In **Get Started**, choose **Assign an assessment** and select the client account.
 
 ## Choose the account and assessment type
 
@@ -50,11 +50,11 @@ Review the account, template, names, dates, recipients, and settings, then save.
 Make any final changes, then follow the Start guidance in Deliver to respondents to move the assessment to In Progress before collecting responses. Your Library template remains available for future assessments.
 
 
-## Optional targets, presentation and scoring
+## Choose the question layout and report settings
 
-**Target Responses** can be left blank when you do not have a planned count. Review the value after adding recipients. Without a target, use Started and Received counts to monitor participation.
+Save the question layout you want respondents to see, such as one question at a time. Choices you make in Library Preview won’t change the live assessment.
 
-Check the saved questionnaire presentation settings, including one-question delivery, rather than relying on temporary Library preview switches. Review **Assessor Scoring → Report scores**, **Industry average period**, and **Show industry average by question in the client portal**. These control different parts of the reporting experience; see [Scoring](../../assessments/scoring.md).
+Before collecting responses, choose how the report will use assessor scores and industry averages. If you want clients to compare individual answers on their dashboard, turn on **Show industry average by question in the client portal**. See [Scoring](../../assessments/scoring.md) for help with these choices.
 
 ## Continue
 

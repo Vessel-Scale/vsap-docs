@@ -22,7 +22,7 @@ The report editor combines a resizable navigation sidebar with the working area.
 
 ![Web report template editor and preview workspace](../assets/screenshots/v275/report-editor.png)
 
-Select report settings or a section to edit it. Use the available section controls to add, remove, reorder, or configure content. Review the save state and use **Save Changes** to persist the intended template configuration. Check the current preview after saving.
+Select report settings or a section to edit it. Use the available section controls to add, remove, reorder, or configure content. Choose **Save Changes**, then preview the saved template.
 
 ## Report settings
 
@@ -67,7 +67,7 @@ Use a relevant assessment for preview and confirm account identity, start and cl
 ## Enable and share the correct report
 
 1. Ensure the template is **Active** and belongs to the intended assessment type.
-2. Set a default when that report should be the type’s standard route target.
+2. Set it as the default if you want it to open when no particular report template is selected.
 3. In **Account → Reports**, enable the appropriate report entry for the specific completed assessment. Repeated uses of a template can have separate entries.
 4. Use the assessment’s report controls or **Share Report** to open or share the intended web report or available stored PDF.
 
@@ -77,7 +77,7 @@ A full web report link identifies the assessment and report template: `/report/{
 
 ## AI report authoring and focused revisions
 
-Open **More Actions → AI Creator** where enabled. Select the assessment type to provide category context. Ask for a structure, then build or revise one section at a time. The internal creator receives the current report content, IDs, settings, and selected section. Very large reports may exceed its context budget; select the relevant section and narrow the request rather than asking it to rewrite unseen content.
+Open **More Actions → AI Creator** and select the assessment type you’re designing for. Describe the report you want, then build or revise one section at a time. For a long report, select the section you want to change and make a focused request.
 
 Use **Prompt ideas** to open a searchable, scrollable list of starting prompts. Each option shows its complete instructions. Selecting one adds it to the editable message; it never sends automatically. Adapt it to your customer, approved branding, audience, and intended outcome.
 
@@ -93,9 +93,9 @@ Examples:
 
 Text slots offer **Preview**, **HTML Source**, and **Rich Text**, including each text column in a two-column block. New empty text starts in Rich Text. Existing or imported HTML opens in Preview so inspection does not rewrite custom markup. HTML Source exposes the exact code and provides **Copy HTML** for focused edits with an external agent. Entering Rich Text for existing HTML warns that editing may simplify complex styling. Use whole-block and report previews to check the final layout and dynamic variables.
 
-### External-agent workflow
+### Work with an external AI assistant
 
-Copy the current AI instructions from the creator panel and supply the exported YAML, approved brand information, audience, and requested scope. External agents should return YAML; internal chat uses editor actions. Import external YAML through the supported import workflow. For a full replacement, include all sections that must remain. Preserve dynamic scores/charts, stable IDs, conditions, and template variables.
+If you use an AI assistant outside the report editor, give it the instructions from the creator panel, your exported YAML, branding, audience, and the changes you want. Ask it to return YAML that you can import. For a full replacement, include every section you want to keep and ask it to preserve scores, charts, IDs, conditions, and template variables.
 
 Use inline-styled semantic HTML for panels, callouts, cards, and roadmaps. Prefer flexible widths, wrapping layouts, responsive images, and readable contrast. Avoid scripts, JavaScript-dependent interactions, and fixed-height text boxes. Never invent assessment results, benchmarks, or trends to fill a visual.
 
@@ -103,7 +103,7 @@ Use inline-styled semantic HTML for panels, callouts, cards, and roadmaps. Prefe
 
 Give the internal creator an exact public page URL and explain what to reuse. It fetches individual pages; it does not crawl a site or authenticate to private content. Scraped images are added to the tenant’s media library. Repeated matching full image URLs reuse active library items, including images shared across pages or added manually by URL. Older uploads without source URLs and identical images at different URLs may not match. Failed image uploads are omitted, so check the resulting layout.
 
-Review the edited fields rather than relying solely on the AI’s description of what changed. Test narrow-screen and printable output, confirm dynamic sections still work, then save and reopen. YAML syntax validation alone does not prove successful import or correct rendering.
+Preview the changes on a small screen and in print. Check that scores, charts, and template variables still display correctly, then save the report. After importing YAML, open the report to check its layout and content.
 
 ## Report content and reader controls
 
@@ -124,11 +124,11 @@ Review these settings for each reusable report and save the template. Preview it
 | Show Print Button | Provides the report’s Print control. | Hides that control. |
 | Enable AI PDF | Print starts an AI-designed PDF in a new tab. | Print opens the browser print dialog. |
 
-Scored questions, unscored non-text questions and text responses serve different purposes. Check both content switches when a response appears to be missing. Report Builder’s editing view always shows both so the reviewer can inspect the source responses; these switches control the reader’s web and AI PDF reports. Numeric responses can include distributions; numeric averages follow their units’ rounding conventions.
+If answers are missing from a report, check **Show text responses** for written answers and **Include Unscored Question Responses** for other unscored answers. You can still review these responses in Report Builder when they’re hidden from the client’s report. Numeric answers can also show response distributions.
 
 ## Industry average by question
 
-Add an **Industry average by question** section where needed in the report design. Its comparison period is configured independently from the client portal’s question comparison opt-in. Use the assessment’s industry average period or the report section’s available period options as appropriate. Missing or suppressed industry data is not a zero result; the report does not disclose the industry organization count.
+Add an **Industry average by question** section where needed in the report design. Choose the comparison period using the assessment’s **Industry average period** or the section’s period options. To show question comparisons on the client dashboard as well, enable that option in the assessment settings. Missing comparisons mean data isn’t available, not a score of zero.
 
 ## Editing reusable content with AI
 

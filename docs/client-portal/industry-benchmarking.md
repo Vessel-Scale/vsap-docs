@@ -11,9 +11,9 @@ Use **Industries** to explore the NAICS classifications available in your portal
 
 ## Read comparisons in context
 
-Check the assessment type, category, industry grouping, and reporting period before interpreting a comparison. A missing result or insufficient benchmark is not a zero score. Current cohort and dashboard comparisons exclude in-progress assessments from finalized score comparisons.
+Check the assessment type, category, industry grouping, and reporting period before interpreting a comparison. A missing result or insufficient benchmark is not a zero score. Comparisons use completed results, so an assessment still in progress won’t appear.
 
-The newer client dashboard can show peer cohort trends and performance bands grouped by sector. Available charts depend on your organization’s portal configuration and the underlying assessment data. Select assessment-type tabs to compare the right results.
+Your dashboard may include trends and score ranges for similar organizations, grouped by sector. Choose an assessment type to see the comparisons available for it.
 
 Use benchmarks to identify questions for discussion: where are the strongest results, which categories suggest a gap, and what practical support would help? Review the underlying responses and recommendations with your account executive before prioritizing work.
 
@@ -25,4 +25,4 @@ Clients see their own account’s results and the industry context made availabl
 
 Where your organization enables it for the assessment, the dashboard can show **Responses vs. industry**. Review your own answer alongside the available industry average for each question. This is separate from the industry score benchmarking and industry browsing views.
 
-Availability depends on the assessment’s question comparison setting and eligible comparison data. The organization count is not displayed. Some comparisons are withheld or unavailable; this is not a zero answer or score. Contact your account executive when you need help interpreting the comparison or understanding the period used.
+A comparison may be missing because there isn’t enough data or your organization hasn’t enabled it. A missing comparison doesn’t mean a score of zero. Ask your account executive for help with the results or the comparison period.

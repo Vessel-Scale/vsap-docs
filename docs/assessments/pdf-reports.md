@@ -17,7 +17,7 @@ With **Enable AI PDF** off, the report’s Print button opens the browser print 
 
 With **Enable AI PDF** on, the report’s **PDF** button starts an AI-designed PDF in a new tab. Allow the tab and wait for completion. The saved report supplies the content; template settings guide layout, density and response detail. Review the finished document before downloading or sharing it.
 
-If generation fails, review the displayed error and retry from the saved report. Do not assume a pending or failed job produced a usable document. You can still use the browser’s own Print command for ordinary printing.
+If generation fails, follow the error message and try again from the saved report. You can also use your browser’s **Print** command to print or save a PDF.
 
 ## Configure the generated PDF
 
@@ -29,6 +29,6 @@ Content switches such as **Show text responses**, **Include Unscored Question Re
 
 A generated PDF is a stored snapshot. Editing notes, assessor scores, response inclusion or a report template does not rewrite the old file. Save the changes, generate a new PDF and select the intended output in **Share Report**. Check its date and content before copying the link or downloading.
 
-Disabling AI PDF changes future Print behavior; it is not a way to revise a PDF already shared. Review the available PDF entries and access controls separately.
+Turning off AI PDF changes how you create future PDFs. To update a report you’ve already shared, generate a new file and share its link.
 
 [Report Builder](report-builder.md) · [PDF settings](../settings/pdf-reports.md) · [Share the results](../getting-started/workflow/step-5-provide-results.md)

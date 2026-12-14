@@ -9,7 +9,7 @@ Review next steps with the client, share the web report, and choose an AI PDF or
 
 ![Share the results guide in Get Started](../../assets/screenshots/v279/guide-share-the-results.png)
 
-Open **Get Started** in the application and select **Show me how** on this card to read its guide. Use the action button to continue to the relevant workspace. Available actions depend on your role and enabled features.
+Open the assessment and choose **Share Report** to review the reports you can share.
 
 ## Review suggestions and agree on project next steps
 
@@ -47,9 +47,9 @@ Print to PDF uses the web report’s print layout and does not run AI PDF genera
 
 ## Use the Share Report dialog
 
-Open **Share Report** for the intended assessment. In **Web Reports**, identify the correct template, check whether it is enabled for clients, and use its open or copy-link control. Where permitted, edit its configuration or use **Manage All Web Reports** for reusable designs. Access is controlled per assessment/report entry; do not assume enabling one report enables every report for an account.
+Open **Share Report** and find the report you want under **Web Reports**. Turn on client access for that report, then open it or copy its link. Each report has its own access setting. To change a reusable design, choose **Manage All Web Reports**.
 
-The PDF area lists available generated outputs and their open, copy-link or download actions. Select the intended version. Save and regenerate after changing notes, responses or scores; a stored PDF does not update itself.
+The PDF area lists the files you’ve generated. Open the file to check it, then copy its link or download it. If you’ve changed notes, responses, or scores, save your changes and generate a new PDF before sharing.
 
 **Enable AI PDF off:** the report’s Print button opens browser printing. **Enable AI PDF on:** that button starts AI PDF generation in a new tab. The browser’s own Print command is available separately. See [PDF Reports](../../assessments/pdf-reports.md).
 
@@ -57,4 +57,4 @@ The PDF area lists available generated outputs and their open, copy-link or down
 
 [Track and measure impact](../../impact-tracker/index.md) · [PDF reports](../../assessments/pdf-reports.md) · [Explore your dashboard](../../dashboard/index.md)
 
-![Current Share Report dialog](../../assets/screenshots/v279/share-report.jpg)
+![Share Report dialog](../../assets/screenshots/v279/share-report.jpg)

@@ -9,7 +9,7 @@ Give each client organization a home for its assessments and results. Add busine
 
 ![Add an account guide in Get Started](../../assets/screenshots/v279/guide-add-an-account.png)
 
-Open **Get Started** in the application and select **Show me how** on this card to read its guide. Use the action button to continue to the relevant workspace. Available actions depend on your role and enabled features.
+In **Get Started**, choose **Add an account** to begin.
 
 ## What can an account represent?
 

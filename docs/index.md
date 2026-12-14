@@ -5,7 +5,7 @@ tags:
 
 # Vessel Smart Assessment Platform Help Center
 
-Turn assessments into useful client results and measurable outcomes. Start with the **Get Started** landing page in the application, then use these guides for the task you are working on.
+Set up an assessment, collect responses, and turn the results into a plan for your client. Start with **Get Started** in the app or choose a guide below.
 
 [Get Started](getting-started/index.md){ .md-button .md-button--primary }
 
@@ -13,7 +13,7 @@ Turn assessments into useful client results and measurable outcomes. Start with 
 
 ## Prepare → Deliver → Analyze
 
-The phases are unnumbered; the workflow runs from **1–6**, matching the [Get Started guide](getting-started/index.md).
+Set up your accounts and templates, guide clients through an assessment, then explore results and track progress.
 
 ### Prepare
 
@@ -50,7 +50,7 @@ Explore [dashboards](dashboard/index.md), the [Client Portal](client-portal/inde
 | Analyze | Industries | [Industry explorer](industries/index.md), [NAICS hierarchy](industries/hierarchy.md), [use across the platform](industries/platform-integration.md) |
 | All phases | Settings | [Overview](settings/index.md), [branding](settings/branding.md), [users](settings/users.md), [roles](settings/permissions.md), [email](settings/email-templates.md), [custom data](settings/custom-data/index.md), [profile](settings/user-profile.md) |
 
-Available tools and labels vary with your role, enabled features, and organization’s terminology. For common questions, visit [FAQ](faq.md). Contact [support@vesselscale.com](mailto:support@vesselscale.com) for help.
+Have a question? Visit the [FAQ](faq.md) or contact [support@vesselscale.com](mailto:support@vesselscale.com).
 
 ## Assessment and reporting help
 

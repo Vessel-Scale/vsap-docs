@@ -12,23 +12,23 @@ Use **Assessment Details → Report Builder** for one assessment’s findings, r
 
 ## Open and review
 
-Use **Edit** for category scores and notes and **Preview** for the saved report layout. In preview, choose the **Report template** where offered and use the sidebar to navigate the full report or a particular section. Resize the navigation and editing panes to fit your screen. Review the category scores, response distributions and evidence before writing findings. The report’s configured sections determine which content appears.
+Choose **Edit** to work on category scores and notes, or **Preview** to read the saved report. Use the sidebar to move between sections, and resize the panes to give yourself more room. Review the scores, responses, and evidence before writing your findings.
 
 ## Write findings and recommendations
 
 Edit assessment-specific content in the report workspace: analysis notes, category findings, qualitative insights, recommendations and solutions. Rich text supports structured headings, lists and emphasis. Keep the client’s answers distinct from your interpretation. Editing a reusable template changes the design shared across assessments; editing this assessment’s notes changes its findings.
 
-## Save notes explicitly
+## Save your changes
 
-Use **Save Changes** and wait for confirmation. Inline typing and draft previews do not prove the content has been saved. Shared reports and PDF output use saved content. When prompted about unsaved changes, choose **Save & Preview** to include your edits or **Preview Saved Report** to inspect the previously saved version. Save before copying a report link or leaving the workspace.
+Choose **Save Changes** before leaving or sharing your report. Shared reports and PDFs use your saved content. If you have unsaved edits when opening a preview, choose **Save & Preview** to include them, or **Preview Saved Report** to read the last saved report.
 
 ## Review Smart Solutions
 
 Where enabled, open **Smart Solutions** to review generated category suggestions and a Plan of Action alongside the conversation. Resize the review and chat panes as needed. Ask for a specific category, recommendation or priority to be refined, then inspect the proposed text and its context.
 
-The initial **Save and apply** applies the reviewed suggestions. Later chat edits update Report Builder drafts; review those changes and use **Save Changes** in Report Builder to persist them. Check every proposed action against the responses and your knowledge of the client before accepting it.
+When you’re happy with the suggestions, choose **Save and apply**. If you continue editing through chat, review the changes in Report Builder and choose **Save Changes**. Check that the recommendations fit the client’s responses and circumstances.
 
-General **Assessment Notes** are optional user-authored content. Use category findings for category analysis and the Plan of Action for priorities and delivery details; do not duplicate the same actions in every section. A report can omit optional Notes.
+Use **Assessment Notes** for any additional context you want to include. Keep category findings with their category and put priorities and next steps in the Plan of Action. You can leave out the Notes section if you don’t need it.
 
 ## Build a Plan of Action
 
@@ -36,7 +36,7 @@ Write **Key Priorities** and **Implementation Details & Timing** for the whole a
 
 ## Assessor scores
 
-Enable the required **Assessor Scoring → Report scores** mode in the assigned assessment’s settings. Enter or select the relevant scores in Report Builder and save. Per-question assessor scores, category source choices and category-only overrides have different effects. See [Read Assessment Scores](scoring.md#assessor-scoring).
+Choose how the report uses assessor scores under **Assessor Scoring → Report scores** in the assessment’s settings. Then enter your scores in Report Builder and save. See [Read Assessment Scores](scoring.md#assessor-scoring) for help choosing a scoring mode.
 
 ## Preview and share
 

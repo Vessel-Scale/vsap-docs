@@ -6,7 +6,7 @@ tags:
 
 # Assessment Details
 
-Open an assessment from its collection or **Account → Assessments**. The header identifies the account, dates and status. The workspace now has **Summary**, **Report Builder**, and **Actions** tabs. Report Builder replaces the former Analysis workspace.
+Open an assessment from its collection or **Account → Assessments**. The header identifies the account, dates and status. Use **Summary** to manage responses, **Report Builder** to prepare findings, and **Actions** to follow up after closure.
 
 ![Assessment Summary](../assets/screenshots/v279/assessment-summary.jpg)
 
@@ -25,7 +25,7 @@ Report Builder becomes available in **Results Review** or **Closed** when at lea
 
 ## Started responses and inclusion in analysis
 
-**Started** means someone began without submitting; **Received** means submitted. A draft is not a received response. Target Responses is optional: leave it blank when there is no planned count. Without a target, review participation counts rather than expecting a target percentage.
+**Started** counts people who have begun answering; **Received** counts submitted responses. You can leave **Target Responses** blank if you don’t have a planned total and use these counts to follow participation.
 
 Where response-management controls are available, inspect a submitted response and choose whether to include it in analysis. Exclusion preserves its record while removing its contribution to calculated results. After changing inclusion, recheck totals, saved findings and any PDFs that need regeneration.
 
@@ -39,7 +39,7 @@ Use **Save Changes** in Report Builder and confirm success before sharing. See [
 
 ## Reports and privacy
 
-**Share Report** lists the web reports and available PDF outputs for this assessment. Check the client access switch for the exact report, then open or copy its link. A copied link and enabled client access serve different purposes: inspect both before handing over results. See [Share the results](../getting-started/workflow/step-5-provide-results.md).
+Open **Share Report** to find this assessment’s web reports and PDFs. Turn on client access for the report you want to share, then open it or copy its link. See [Share the results](../getting-started/workflow/step-5-provide-results.md).
 
 A template’s client Library visibility controls which assessments clients can create. **Privacy → Hide from account executives & admins** controls access to a client-created assessment; ordinary staff cannot see that private assessment through View as Client. Clients can edit analysis for assessments they created; staff-created assessments remain read-only for clients.
 

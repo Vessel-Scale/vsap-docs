@@ -309,13 +309,9 @@ See [Create Assessment](library/create.md) in the Library section for instructio
 
 ## Where should a new user start?
 
-1. Open **Get Started** using the rocket icon.
+Open **Get Started** from the rocket icon in the sidebar. Choose the task you want to do, or select **Show me how** for instructions.
 
-2. Staff follow **Prepare → Deliver → Analyze**; clients follow **Prepare → Assess → Review and act**.
-
-3. Select a card for guidance and use its action button to continue.
-
-4. See [staff Get Started](getting-started/index.md) or [client Get Started](client-portal/getting-started.md).
+See the [staff guide](getting-started/index.md) or [client guide](client-portal/getting-started.md).
 
 ## Where did Library, Reports, and Intake Forms move?
 
@@ -323,43 +319,29 @@ Use **Assessments → Library**, **Assessments → Reports**, and **Accounts →
 
 ## Does publishing a template start collection?
 
-1. No.
+No. Publishing makes a template ready to use. To collect responses, assign it to an account, change the assessment from **Draft** to **In Progress**, and check its start and end dates before sending invitations.
 
-2. Publish the reusable Library template, assign an assessment to an account, then change the assigned assessment from **Draft** to **In Progress**.
-
-3. Check its date window before sharing links.
-
-4. See [delivery](getting-started/workflow/step-3-deliver.md).
+See [Deliver to respondents](getting-started/workflow/step-3-deliver.md).
 
 ## How do I add an organization or let it register itself?
 
-1. Use **Accounts → Add Account** or share an intake form.
+Choose **Accounts → Add Account** to enter the organization’s details yourself, or share an intake form so they can enter their own information. An intake form can also create an assessment and take the respondent straight to it.
 
-2. Intake forms can collect account details only or create an assessment and redirect into it when configured.
-
-3. See [account setup](getting-started/before-you-begin/add-account.md) and [intake forms](settings/intake-forms.md).
+See [Add an account](getting-started/before-you-begin/add-account.md) and [Intake Forms](settings/intake-forms.md).
 
 ## Can clients create assessments and keep them private?
 
-1. Clients can select a visible type from their Library and choose **Create This Assessment for My Account**. **Privacy → Hide from account executives & admins** keeps self-created work within the account team.
-
-2. Ordinary staff cannot see it through View as Client.
-
-3. See [client Library](client-portal/library.md).
+Yes. Clients can choose a template from their [Library](client-portal/library.md) and select **Create This Assessment for My Account**. They can turn on **Privacy → Hide from account executives & admins** to keep that work within their account team. It will stay hidden from ordinary staff, including in **View as Client**.
 
 ## Why can’t a respondent open an assessment?
 
-1. Check the status, start/end dates, and the link being used.
+Check that the assessment is **In Progress** and today is within its start and end dates. Ask the respondent to use their original invitation link, especially if they are returning to an unfinished response.
 
-2. Collection must be open.
-
-3. Preserve personalized response/resume links so the correct respondent identity stays attached.
-
-4. See [assessment details](assessments/details.md).
+See [Assessment Details](assessments/details.md).
 
 ## Where do I save report findings?
 
-1. Open the assessment and choose **Build Report**.
+1. Open the assessment and choose **Report Builder**.
 2. Review each category and write your findings, recommendations, and Plan of Action.
 3. Select **Save Changes** and confirm success before leaving.
 
@@ -376,13 +358,7 @@ See [Web Reports](settings/web-reports.md) and [PDF output](assessments/pdf-repo
 
 ## What happens to actions when an assessment closes?
 
-1. At first closure, review, edit, and exclude the proposed items.
-
-2. Accepted category recommendations and Plan of Action items populate the tracker’s four lists.
-
-3. Manage them directly afterward; reclosing does not regenerate them.
-
-4. See [Action Tracker](impact-tracker/index.md).
+The first time you close an assessment, you can review and edit the recommendations and Plan of Action items that will be added to the tracker. After that, make changes directly in the [Action Tracker](impact-tracker/index.md). Closing the assessment again won’t replace those items.
 
 ## Why are evidence or conditional controls missing?
 
@@ -394,11 +370,9 @@ Check status, included responses, assessment type, and available comparison data
 
 ## How do I export data or use a pivot?
 
-1. Select the assessment type in Dashboard, then use **Export** or **Analytics**.
+Choose an assessment type in **Dashboard**, then select **Export** to download data or **Analytics** to explore it. When exporting, select any extra account columns you need.
 
-2. Choose additional account columns explicitly when needed.
-
-3. See [exports](dashboard/download.md) and [pivot analysis](dashboard/pivot-table.md).
+See [exports](dashboard/download.md) and [pivot analysis](dashboard/pivot-table.md).
 
 ## Can I use browser translation?
 
@@ -412,7 +386,7 @@ YAML is a structured text format used for template and data import/export. Use a
 
 1. Refresh the page, confirm your account and role, and check that the assessment’s status and dates permit the action.
 
-2. Use current sidebar navigation to revisit the workspace.
+2. Return to the page using the sidebar.
 
 3. If the problem persists, contact [support@vesselscale.com](mailto:support@vesselscale.com) with the page, action, and error message.
 
@@ -444,7 +418,7 @@ First, test the complete flow with a non-production assessment on the browser an
 7. Select **Submit** and confirm that submission succeeds.
 
 !!! note "Draft storage is not submission"
-    Local browser storage can preserve draft work, but it is not a submitted response and does not guarantee that a closed page will reopen offline. The full offline scenario has not been verified in this documentation refresh. Contact your assessment owner if the test fails.
+    Local browser storage can preserve draft work, but it is not a submitted response and does not guarantee that a closed page will reopen offline. Keep the questionnaire open and reconnect before submitting. If you can’t continue, contact your assessment owner.
 
 ## Why does a sidebar single click return me to the last page?
 
@@ -454,15 +428,15 @@ First, test the complete flow with a non-production assessment on the browser an
 
 ## Why is Report Builder disabled?
 
-It requires an assessment in Results Review or Closed with at least one received response. Started drafts do not count. Move out of collection when appropriate and check the Received count. See [Assessment Details](assessments/details.md).
+Report Builder opens once the assessment is in **Results Review** or **Closed** and has at least one submitted response. Check the **Received** count; unfinished responses don’t count yet. See [Assessment Details](assessments/details.md).
 
 ## Does changing a questionnaire preview switch change the live assessment?
 
-No. Preview switches are temporary. Save the corresponding template or assigned assessment delivery settings separately. [Preview options](library/preview.md) explains the on/off behavior and public preview sharing.
+No. Your choices only affect the preview. To change what respondents see, save the presentation settings on the template or assigned assessment. See [Preview options](library/preview.md).
 
 ## Why does Print generate a document instead of opening browser printing?
 
-The report has Enable AI PDF on. Off uses the browser print dialog; on generates an AI-designed PDF in a new tab. Your browser’s own Print command is separate. See [PDF Reports](assessments/pdf-reports.md).
+The report has **Enable AI PDF** turned on, so it creates an AI-designed document in a new tab. You can still use your browser’s **Print** command to print or save the web report. See [PDF Reports](assessments/pdf-reports.md).
 
 ## Why are text answers or unscored responses missing from a report?
 
@@ -470,4 +444,4 @@ Check Show text responses and Include Unscored Question Responses separately in 
 
 ## Are report industry averages and the client question comparison the same switch?
 
-No. Industry average period controls report comparisons. Show industry average by question in the client portal is a separate opt-in. Missing or suppressed comparison data is not zero. See [Scoring](assessments/scoring.md#industry-averages).
+No. Use **Industry average period** to choose comparisons for reports. Turn on **Show industry average by question in the client portal** if you also want clients to compare individual answers on their dashboard. See [Scoring](assessments/scoring.md#industry-averages).

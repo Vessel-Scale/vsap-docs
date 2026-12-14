@@ -5,7 +5,7 @@ tags:
 
 # Permissions and User Roles
 
-Available pages and actions depend on your role, account access, and your organization’s enabled features. Get Started uses the same role-specific workflow so clients and staff see relevant guidance.
+Your role determines which tools and accounts you can use. If you need access to something that’s missing, ask your administrator.
 
 ## Staff roles
 
@@ -13,11 +13,11 @@ Available pages and actions depend on your role, account access, and your organi
 
 **Account Executives** work with the accounts and assessments available to them: prepare assessments, invite respondents, review results, build reports, and follow up on actions. Library tools may be available where assessment editing is enabled; administration and publishing actions follow their own permissions.
 
-**Directors access** enables the program-wide dashboard view. It does not mean the viewer should interpret a program total as an individual assessment’s result.
+**Directors access** opens a dashboard for reviewing activity and impact across the program.
 
 ## Client role
 
-Clients work within their own account. They can complete assigned assessments, start an assessment from a client-visible Library template, and review the results and reports made available to them. Where the newer portal features are enabled, clients can maintain their account information and follow up through Actions.
+Clients work within their own account. They can complete assigned assessments, start an assessment from a client-visible Library template, and review the results and reports made available to them. If those tools are enabled, clients can also update their account information and follow up through **Actions**.
 
 Clients use the supplied templates; they do not manage the staff Library or tenant settings. Account information, user controls, and editing actions follow the permissions offered in their portal.
 
@@ -29,6 +29,6 @@ Template client visibility is a separate control: it determines which eligible p
 
 ## Resolve missing access
 
-Check the current account, role, assessment status, date window, and enabled feature before expecting a button or page. Ask your administrator about missing staff tools; ask your account executive about assigned assessments and report access. Use the invitation and role controls in [Manage Users](users.md) rather than assuming a contact entry alone grants access.
+If a page or action is missing, check that you’re in the right account and that the assessment is open for that task. Ask your administrator about staff tools, or your account executive about assigned assessments and reports. To give someone a login, invite them through [Manage Users](users.md); adding a contact doesn’t create access.
 
 [Client Portal](../client-portal/index.md) · [Account assignments](../accounts/details.md#assignments-and-actions) · [Settings](index.md)

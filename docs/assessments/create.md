@@ -36,4 +36,4 @@ Leave **Target Responses** blank if there is no planned response count. Review i
 
 Choose **Assessor Scoring → Report scores** to use response scores only, assessor and response scores with delta, assessor scores only, or a category score override. Enter and save assessor values later in Report Builder. See [Scoring](scoring.md#assessor-scoring).
 
-**Industry average period** can inherit the assessment type default, omit industry averages, use responses from all years or use the same year as the assessment. **Show industry average by question in the client portal** is an independent opt-in. Review both for the intended audience.
+**Industry average period** can inherit the assessment type default, omit industry averages, use responses from all years or use the same year as the assessment. Turn on **Show industry average by question in the client portal** if you also want clients to compare individual answers on their dashboard.

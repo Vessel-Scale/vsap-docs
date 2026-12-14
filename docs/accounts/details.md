@@ -22,7 +22,7 @@ Open **Assessments** to find work linked to this organization. Check names, date
 
 ## Reports and client access
 
-Open **Reports** to manage the completed assessment reports available in the Client Portal. The list pairs each report template with its particular assessment. Use **Manage** and the available enable/disable controls to configure the intended report entries; check each assessment rather than assuming one choice enables every report for the organization.
+Open **Reports** to manage the completed assessment reports available in the Client Portal. The list pairs each report template with its particular assessment. Choose **Manage** to turn client access on or off for each report. Each assessment’s reports have their own access settings.
 
 ![Account Reports tab with assessment-specific report entries](../assets/screenshots/v275/account-reports.png)
 
@@ -51,4 +51,4 @@ Add questions from Available questions, remove unwanted entries from Shown to cl
 
 ![Client portal comparison question configuration](../assets/screenshots/v279/client-portal-question-settings.jpg)
 
-This chooses the question list for the client portal comparison. It does not remove questions from the questionnaire or turn on industry comparisons. Enable **Show industry average by question in the client portal** on the relevant assessment/type separately, then check the result through View as Client. Report industry periods and sections are configured separately.
+To display these comparisons, also enable **Show industry average by question in the client portal** on the assessment or its type. Use **View as Client** to check the result. Choosing comparison questions here won’t change the questionnaire or the report’s industry comparison settings.

@@ -6,13 +6,13 @@ tags:
 
 # Get Started
 
-The **Get Started** landing page in the application guides you from account setup to client results and measurable outcomes. Open it from the rocket icon in the sidebar. Staff see **Prepare → Deliver → Analyze**; clients see a guide for their own account.
+Open **Get Started** from the rocket icon in the sidebar. It walks you through setting up an account, running an assessment, sharing results, and following up with your client.
 
 ![Get Started landing page with Prepare, Deliver, and Analyze](../assets/screenshots/v279/getting-started.png)
 
 ## Prepare → Deliver → Analyze
 
-These are the same three illustrations used by the product’s Get Started landing page.
+Prepare your accounts and templates, deliver assessments and reports, then analyze results and track progress.
 
 <div class="grid cards" markdown>
 
@@ -32,9 +32,9 @@ These are the same three illustrations used by the product’s Get Started landi
 
 ## Use the landing page
 
-Select a phase in the illustrated header to jump to its cards. Select **Show me how** on a card to open a detailed guide, then use its action button to continue in the application. The **Video Tutorials** sidebar opens related videos. Quick Links opens the full guide or Help Center. **Where to find** guidance helps locate the next action. The header help button opens relevant workflow guidance where a matching guide is available.
+Select **Prepare**, **Deliver**, or **Analyze** in the banner to jump to that part of the page. Each card has an action to start work and **Show me how** for instructions. Some actions ask you to choose an account or assessment first.
 
-The guides and actions reflect your role, enabled features, and organization’s terminology. Some actions ask you to choose an account or assessment first.
+Need help along the way? Open **Help** at the top of the screen, browse **Video Tutorials**, or follow a link to the Help Center. The cards you see depend on your role and the tools your organization uses.
 
 ## Prepare
 
@@ -56,7 +56,7 @@ For your first template, work with the Vessel team to connect your assessment’
 | 5 | [Build your report](workflow/step-4-build-report.md) | Review scores and evidence, write and save findings, and prepare a Plan of Action. |
 | 6 | [Share the results](workflow/step-5-provide-results.md) | Review next steps with the client, confirm report access, close the assessment, and share the report. |
 
-**Draft → In Progress → Results Review → Closed** describes an individual assessment’s status. Publishing a Library template prepares reusable content; moving an assigned assessment to In Progress starts collection. The older standalone Publish guide is retained at [Start response collection](workflow/step-2-publish.md).
+An assessment moves through **Draft → In Progress → Results Review → Closed**. After assigning it, [start response collection](workflow/step-2-publish.md) when you’re ready to invite respondents.
 
 ## Analyze
 
@@ -67,24 +67,20 @@ For your first template, work with the Vessel team to connect your assessment’
 | [Understand your ecosystem](../ecosystem/index.md) | Map locations, scores, and impact, then filter by geography, industry, and account characteristics. |
 | [Track and measure impact](../impact-tracker/index.md) | Manage the actions reviewed at first closure, add project links, record outcomes, and inspect their aggregated impact. |
 
-## Getting started as a client
+## Helping a client get started
 
-Your guide focuses on your organization: review your account where available, find an assessment in the client Library, assess your organization, complete responses, review results, and follow through on actions. Dashboard, Account, and Actions availability depends on your organization’s configuration. See [Client Get Started](../client-portal/getting-started.md).
+Clients have a [Get Started guide](../client-portal/getting-started.md) for their own organization. Use it to help them find an assessment, submit responses, review results, and follow up on actions.
 
 ## Find the right workspace
 
 - **Accounts → Intake Forms** manages public onboarding forms.
 - **Assessments → Library** manages your reusable assessment templates.
 - **Assessments → Reports** manages reusable web report templates.
-- **Assessment details → Report Builder** holds findings and recommendations for one assessment. Use **Save Changes** to persist your report edits.
+- **Assessment details → Report Builder** holds findings and recommendations for one assessment. Use **Save Changes** to save your report edits.
 - **Settings** holds branding, email templates, users, and custom data.
 
 Use [FAQ](../faq.md) for common questions or contact [support@vesselscale.com](mailto:support@vesselscale.com).
 
-## Numbering and contextual help
+## Before you send or share
 
-The phase labels **Prepare**, **Deliver**, and **Analyze** are unnumbered. The landing page numbers the complete workflow **1–6**: Add an account, Design an assessment, Assign an assessment, Deliver to respondents, Build your report, Share the results. Prepare contains steps 1–2; Deliver contains steps 3–6. Analyze provides the wider exploration tools. The collection workflow also separates starting an assessment from delivering its links.
-
-Use a card’s action to start work and **Show me how** for guidance. The header **Help** button opens the relevant quick guide where supported; its detailed help link opens the Help Center. Other screens open contextual documentation directly. The help drawer also offers videos and the Help Assistant. Clients and View as Client use client-specific guidance.
-
-Before delivery, [test the questionnaire preview options](../library/preview.md). Before sharing, review [assessor scores](../assessments/scoring.md#assessor-scoring), [report content switches](../settings/web-reports.md#report-content-and-reader-controls) and [AI PDF on/off behavior](../assessments/pdf-reports.md).
+Before inviting respondents, [preview the questionnaire](../library/preview.md). Before sharing results, review [assessor scores](../assessments/scoring.md#assessor-scoring), [choose what the report includes](../settings/web-reports.md#report-content-and-reader-controls), and [create a PDF](../assessments/pdf-reports.md) if you need one.

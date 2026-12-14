@@ -5,7 +5,7 @@ tags:
 
 # Start response collection
 
-Starting collection is part of **Deliver → Deliver to respondents** in the current Get Started page. Follow [Deliver to respondents](step-3-deliver.md) for the complete guide.
+When your assessment is ready, open it for responses and invite your respondents. See [Deliver to respondents](step-3-deliver.md) for help choosing and sharing links.
 
 1. Open the assigned assessment and review its questions, recipients, response target, dates, and evidence settings while it is **Draft**.
 2. Change its status to **In Progress** when it is ready for responses.
@@ -19,4 +19,4 @@ Publishing a reusable Library template and starting an account assessment are se
 
 ## Confirm the delivery settings
 
-Check the assigned assessment’s saved presentation and response settings before starting. Library preview switches do not save the respondent layout. A Library public preview link lets people inspect content; collect real responses with this assessment’s anonymous or personalized link.
+Before sending invitations, save your questionnaire layout and response settings. Use the assessment’s anonymous or personalized links to collect answers. A Library preview link lets people review the questions without submitting a response.
