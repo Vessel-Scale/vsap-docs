@@ -9,7 +9,7 @@ Turn assessments into useful client results and measurable outcomes. Start with 
 
 [Get Started](getting-started/index.md){ .md-button .md-button--primary }
 
-![Get Started landing page with Prepare, Deliver, and Analyze](assets/screenshots/v279/getting-started.png)
+![Get Started hero banner: Prepare, Deliver, and Analyze](assets/screenshots/v279/get-started-hero.png)
 
 ## Prepare → Deliver → Analyze
 

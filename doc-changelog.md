@@ -16,8 +16,9 @@ The entries below cover only the v2.78 and v2.79 documentation changes delivered
 
 ### Documentation revision — 2026-12-14
 
+- Cropped Home’s image directly from `docs/assets/screenshots/v279/getting-started.png` to `get-started-hero.png` (1312 × 255 pixels, offset 104, 183), showing only the Prepare / Deliver / Analyze hero banner.
 - Renamed the staff page/tab and related help labels to **Get Started**, retaining existing URLs. Moved FAQ to the third tab, after Home and Get Started.
-- Removed client Get Started links from staff Home and placed the same staff landing-page screenshot used by Get Started directly below Home’s primary guide link.
+- Removed client Get Started links from staff Home and placed a compact hero-banner crop of the staff Get Started screenshot directly below Home’s primary guide link. The full screenshot remains in the Get Started guide.
 
 ### Release coverage
 
