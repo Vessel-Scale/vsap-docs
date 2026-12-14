@@ -25,7 +25,7 @@ When a client cannot respond, check assessment status and dates. When a report i
 
 [Client Getting Started](getting-started.md) · [Account details](../accounts/details.md) · [Web report settings](../settings/web-reports.md) · [Permissions](../settings/permissions.md)
 
-## Verify v2.79 client results
+## Verify client results
 
 Enter through the account’s **View as Client** action and check the refreshed Getting Started cards and contextual help. Review the client Library, its assessment history, the assessment-specific report access switches and any Responses vs. industry card. A staff preview retains staff permissions; it does not grant access to client-private assessments or prove every control is editable by a client login.
 

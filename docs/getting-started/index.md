@@ -87,4 +87,4 @@ The phase labels **Prepare**, **Deliver**, and **Analyze** are unnumbered. The l
 
 Use a card’s action to start work and **Show me how** for guidance. The header **Help** button opens the relevant quick guide where supported; its detailed help link opens the Help Center. Other screens open contextual documentation directly. The help drawer also offers videos and the Help Assistant. Clients and View as Client use client-specific guidance.
 
-Before delivery, [test the questionnaire preview options](../library/preview.md). Before sharing, review [assessor scores](../assessments/scoring.md#assessor-scoring), [report content switches](../settings/web-reports.md#report-content-and-reader-controls-in-v279) and [AI PDF on/off behavior](../assessments/pdf-reports.md).
+Before delivery, [test the questionnaire preview options](../library/preview.md). Before sharing, review [assessor scores](../assessments/scoring.md#assessor-scoring), [report content switches](../settings/web-reports.md#report-content-and-reader-controls) and [AI PDF on/off behavior](../assessments/pdf-reports.md).

@@ -79,7 +79,6 @@ nav:
       - 6 — Share the results: getting-started/workflow/step-5-provide-results.md
     - Analyze: getting-started/analyze.md
     - Start Response Collection: getting-started/workflow/step-2-publish.md
-  - FAQ: faq.md
   - Accounts:
     - Overview: accounts/index.md
     - Account Details: accounts/details.md
@@ -87,17 +86,6 @@ nav:
     - Edit Account: accounts/edit.md
     - Import & Export: accounts/import-export.md
     - Intake Forms: settings/intake-forms.md
-  - Assessments:
-    - Overview: assessments/index.md
-    - Assessment Details: assessments/details.md
-    - Assign Assessment: assessments/create.md
-    - Question Types: assessments/question-types.md
-    - Read Scores: assessments/scoring.md
-    - Reports:
-      - Web: assessments/report-builder.md
-      - PDF: assessments/pdf-reports.md
-      - Template Settings: settings/web-reports.md
-      - PDF Settings: settings/pdf-reports.md
   - Library:
     - Overview: library/index.md
     - Assessment List: library/list.md
@@ -108,12 +96,42 @@ nav:
     - Question Types: library/question-types.md
     - Scoring: library/scoring.md
     - Editing Icons: library/editing-icons.md
+  - Assessments:
+    - Overview: assessments/index.md
+    - Assign Assessment: assessments/create.md
+    - Assessment Details: assessments/details.md
+    - Question Types: assessments/question-types.md
+    - Read Scores: assessments/scoring.md
+    - Reports:
+      - Web: assessments/report-builder.md
+      - PDF: assessments/pdf-reports.md
+      - Template Settings: settings/web-reports.md
+      - PDF Settings: settings/pdf-reports.md
+  - Dashboards:
+    - Overview: dashboard/index.md
+    - Directors Dashboard: dashboard/directors-dashboard.md
+    - Components: dashboard/components.md
+    - Configure Dashboard: dashboard/configure.md
+    - Export Data: dashboard/download.md
+    - Pivot Table: dashboard/pivot-table.md
+  - Client Portal:
+    - Getting Started: client-portal/getting-started.md
+    - Overview: client-portal/index.md
+    - Library: client-portal/library.md
+    - All Available Assessments: client-portal/all-available-assessments.md
+    - Your Assessments: client-portal/assessments-table.md
+    - Industry Benchmarking: client-portal/industry-benchmarking.md
+    - Account Executive Notes: client-portal/ae-notes.md
   - Ecosystem:
     - Overview: ecosystem/index.md
     - Filters: ecosystem/filters.md
     - Scores View: ecosystem/scores.md
     - Account List & Details: ecosystem/accounts.md
     - Legislators: ecosystem/legislators.md
+  - Action Tracker:
+    - Overview: impact-tracker/index.md
+    - Collaboration & Comments: impact-tracker/collaboration.md
+    - Impact Metrics: impact-tracker/metrics.md
   - Industries:
     - Overview: industries/index.md
     - NAICS Hierarchy: industries/hierarchy.md
@@ -130,26 +148,8 @@ nav:
       - NAICS Codes: settings/custom-data/naics.md
       - Regional Associations: settings/custom-data/rma.md
       - Regions: settings/custom-data/regions.md
-      - Media Library: settings/custom-data/media-library.md    
-  - Client Portal:
-    - Getting Started: client-portal/getting-started.md
-    - Overview: client-portal/index.md
-    - Library: client-portal/library.md
-    - Your Assessments: client-portal/assessments-table.md
-    - All Available Assessments: client-portal/all-available-assessments.md
-    - Industry Benchmarking: client-portal/industry-benchmarking.md
-    - Account Executive Notes: client-portal/ae-notes.md
-  - Dashboards:
-    - Overview: dashboard/index.md
-    - Directors Dashboard: dashboard/directors-dashboard.md
-    - Components: dashboard/components.md
-    - Configure Dashboard: dashboard/configure.md
-    - Export Data: dashboard/download.md
-    - Pivot Table: dashboard/pivot-table.md
-  - Action Tracker:
-    - Overview: impact-tracker/index.md
-    - Collaboration & Comments: impact-tracker/collaboration.md
-    - Impact Metrics: impact-tracker/metrics.md
+      - Media Library: settings/custom-data/media-library.md
+  - FAQ: faq.md
 
 extra:
   social:

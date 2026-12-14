@@ -105,7 +105,7 @@ Give the internal creator an exact public page URL and explain what to reuse. It
 
 Review the edited fields rather than relying solely on the AI’s description of what changed. Test narrow-screen and printable output, confirm dynamic sections still work, then save and reopen. YAML syntax validation alone does not prove successful import or correct rendering.
 
-## Report content and reader controls in v2.79
+## Report content and reader controls
 
 ![Report content and reader controls](../assets/screenshots/v279/report-content-settings.jpg)
 
