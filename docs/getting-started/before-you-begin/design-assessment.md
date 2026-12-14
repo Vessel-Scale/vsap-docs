@@ -7,9 +7,9 @@ tags:
 
 Start with a Vessel template, then tailor questions and recommendations to your organization. Adjust categories and scoring to fit your goals, then preview and publish a reusable template for future assessments.
 
-![Design an assessment guide in Getting Started](../../assets/screenshots/v279/guide-design-an-assessment.png)
+![Design an assessment guide in Get Started](../../assets/screenshots/v279/guide-design-an-assessment.png)
 
-Open **Getting Started** in the application and select **Show me how** on this card to read its guide. Use the action button to continue to the relevant workspace. Available actions depend on your role and enabled features.
+Open **Get Started** in the application and select **Show me how** on this card to read its guide. Use the action button to continue to the relevant workspace. Available actions depend on your role and enabled features.
 
 ## Start with the Shared Template Library
 

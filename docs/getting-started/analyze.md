@@ -6,7 +6,7 @@ tags:
 
 # Analyze
 
-After delivering assessments and sharing results, use the **Analyze** phase of Getting Started to explore patterns and follow outcomes. Select a card for its detailed in-product guide and use the action button to open the workspace or choose the account/assessment to investigate.
+After delivering assessments and sharing results, use the **Analyze** phase of Get Started to explore patterns and follow outcomes. Select a card for its detailed in-product guide and use the action button to open the workspace or choose the account/assessment to investigate.
 
 | Card | Next task |
 | --- | --- |
@@ -17,7 +17,7 @@ After delivering assessments and sharing results, use the **Analyze** phase of G
 
 Assessment scores, report findings, action status, and recorded impact answer different questions. Check the selected type, timeframe, filters, and aggregation before comparing results. Keep missing data distinct from zero.
 
-[Back to Getting Started](index.md) · [Share the results](workflow/step-5-provide-results.md) · [Client workflow](../client-portal/getting-started.md)
+[Back to Get Started](index.md) · [Share the results](workflow/step-5-provide-results.md) · [Client workflow](../client-portal/getting-started.md)
 
 ## Review the source of reported results
 

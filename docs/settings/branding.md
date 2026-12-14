@@ -9,7 +9,7 @@ tags:
 
 # Branding
 
-Branding also controls the assessment terminology and supported report-analysis labels used in Getting Started and the Client Portal. A renamed label can change what a guide or action list is called without changing its purpose. Reusable report layout and PDF output settings are managed separately in **Assessments → Reports**.
+Branding also controls the assessment terminology and supported report-analysis labels used in Get Started and the Client Portal. A renamed label can change what a guide or action list is called without changing its purpose. Reusable report layout and PDF output settings are managed separately in **Assessments → Reports**.
 
 Customize the visual identity, colors, logos, and terminology for your platform instance. These settings appear throughout the application and affect how your organization is represented to all users.
 

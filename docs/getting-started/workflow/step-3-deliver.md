@@ -7,9 +7,9 @@ tags:
 
 Start your assessment, share links, and follow response progress. Use an anonymous link or personalized invitations, then move to Results Review when collection is complete.
 
-![Deliver to respondents guide in Getting Started](../../assets/screenshots/v279/guide-deliver-to-respondents.png)
+![Deliver to respondents guide in Get Started](../../assets/screenshots/v279/guide-deliver-to-respondents.png)
 
-Open **Getting Started** in the application and select **Show me how** on this card to read its guide. Use the action button to continue to the relevant workspace. Available actions depend on your role and enabled features.
+Open **Get Started** in the application and select **Show me how** on this card to read its guide. Use the action button to continue to the relevant workspace. Available actions depend on your role and enabled features.
 
 ## Start the assessment
 

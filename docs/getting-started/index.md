@@ -4,15 +4,15 @@ tags:
   - getting-started
 ---
 
-# Getting Started
+# Get Started
 
-The **Getting Started** landing page in the application guides you from account setup to client results and measurable outcomes. Open it from the rocket icon in the sidebar. Staff see **Prepare → Deliver → Analyze**; clients see a guide for their own account.
+The **Get Started** landing page in the application guides you from account setup to client results and measurable outcomes. Open it from the rocket icon in the sidebar. Staff see **Prepare → Deliver → Analyze**; clients see a guide for their own account.
 
-![Getting Started landing page with Prepare, Deliver, and Analyze](../assets/screenshots/v279/getting-started.png)
+![Get Started landing page with Prepare, Deliver, and Analyze](../assets/screenshots/v279/getting-started.png)
 
 ## Prepare → Deliver → Analyze
 
-These are the same three illustrations used by the product’s Getting Started landing page.
+These are the same three illustrations used by the product’s Get Started landing page.
 
 <div class="grid cards" markdown>
 
@@ -69,7 +69,7 @@ For your first template, work with the Vessel team to connect your assessment’
 
 ## Getting started as a client
 
-Your guide focuses on your organization: review your account where available, find an assessment in the client Library, assess your organization, complete responses, review results, and follow through on actions. Dashboard, Account, and Actions availability depends on your organization’s configuration. See [Client Getting Started](../client-portal/getting-started.md).
+Your guide focuses on your organization: review your account where available, find an assessment in the client Library, assess your organization, complete responses, review results, and follow through on actions. Dashboard, Account, and Actions availability depends on your organization’s configuration. See [Client Get Started](../client-portal/getting-started.md).
 
 ## Find the right workspace
 

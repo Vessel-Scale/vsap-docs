@@ -49,4 +49,4 @@ Save the report content, then review proposed Action Tracker items at first clos
 
 After closing, use **Actions** for follow-up. Reclosing does not recreate or refresh existing action items. Update them directly, including Global Items for assessment-level priorities and implementation work.
 
-[Getting Started](../getting-started/index.md) · [Report Builder](report-builder.md) · [Action Tracker](../impact-tracker/index.md)
+[Get Started](../getting-started/index.md) · [Report Builder](report-builder.md) · [Action Tracker](../impact-tracker/index.md)

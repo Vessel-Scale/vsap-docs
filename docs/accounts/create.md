@@ -8,7 +8,7 @@ tags:
 
 # Create Account
 
-Choose **Add Account** from the Accounts list or the **Add an account** action in Getting Started. An account can represent an organization, an individual, or a general survey grouping; choose a consistent approach for your program. To collect information from the organization instead, share an [intake form](../settings/intake-forms.md).
+Choose **Add Account** from the Accounts list or the **Add an account** action in Get Started. An account can represent an organization, an individual, or a general survey grouping; choose a consistent approach for your program. To collect information from the organization instead, share an [intake form](../settings/intake-forms.md).
 
 Use this form to add a new account to the platform.
 
@@ -46,7 +46,7 @@ After filling in the required fields, click **Save** to create the account. Vali
 
 ## Related
 
-- [Getting Started: Step 1](../getting-started/before-you-begin/add-account.md) — Quick-start guide to creating accounts
+- [Get Started: Step 1](../getting-started/before-you-begin/add-account.md) — Quick-start guide to creating accounts
 - [Edit Account](edit.md) — Full field reference
 - [Account Details](details.md) — View account information
 - [Accounts](index.md) — Accounts overview

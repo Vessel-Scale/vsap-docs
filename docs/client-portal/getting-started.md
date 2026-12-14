@@ -3,11 +3,11 @@ tags:
   - client-portal
 ---
 
-# Getting Started in Your Client Portal
+# Get Started in Your Client Portal
 
-Open **Getting Started** from the portal’s rocket icon. Your landing page focuses on your own organization and uses three phases: **Prepare → Assess → Review and act**.
+Open **Get Started** from the portal’s rocket icon. Your landing page focuses on your own organization and uses three phases: **Prepare → Assess → Review and act**.
 
-![Role-specific client Getting Started landing page](../assets/screenshots/v279/client-getting-started.jpg)
+![Role-specific client Get Started landing page](../assets/screenshots/v279/client-getting-started.jpg)
 
 Select a card to read its guidance, then use the action button to open the relevant page. Your guide and available tools follow your organization’s enabled features.
 

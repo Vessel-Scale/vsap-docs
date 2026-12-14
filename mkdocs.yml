@@ -67,7 +67,7 @@ markdown_extensions:
 nav:
   - Home:
     - index.md
-  - Getting Started:
+  - Get Started:
     - Landing Page: getting-started/index.md
     - Prepare:
       - 1 — Add an account: getting-started/before-you-begin/add-account.md
@@ -79,6 +79,7 @@ nav:
       - 6 — Share the results: getting-started/workflow/step-5-provide-results.md
     - Analyze: getting-started/analyze.md
     - Start Response Collection: getting-started/workflow/step-2-publish.md
+  - FAQ: faq.md
   - Accounts:
     - Overview: accounts/index.md
     - Account Details: accounts/details.md
@@ -115,7 +116,7 @@ nav:
     - Export Data: dashboard/download.md
     - Pivot Table: dashboard/pivot-table.md
   - Client Portal:
-    - Getting Started: client-portal/getting-started.md
+    - Get Started: client-portal/getting-started.md
     - Overview: client-portal/index.md
     - Library: client-portal/library.md
     - All Available Assessments: client-portal/all-available-assessments.md
@@ -149,7 +150,6 @@ nav:
       - Regional Associations: settings/custom-data/rma.md
       - Regions: settings/custom-data/regions.md
       - Media Library: settings/custom-data/media-library.md
-  - FAQ: faq.md
 
 extra:
   social:

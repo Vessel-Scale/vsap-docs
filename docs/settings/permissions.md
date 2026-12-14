@@ -5,7 +5,7 @@ tags:
 
 # Permissions and User Roles
 
-Available pages and actions depend on your role, account access, and your organization’s enabled features. Getting Started uses the same role-specific workflow so clients and staff see relevant guidance.
+Available pages and actions depend on your role, account access, and your organization’s enabled features. Get Started uses the same role-specific workflow so clients and staff see relevant guidance.
 
 ## Staff roles
 

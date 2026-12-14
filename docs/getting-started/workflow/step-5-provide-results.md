@@ -7,9 +7,9 @@ tags:
 
 Review next steps with the client, share the web report, and choose an AI PDF or Print to PDF. Confirm report access and refine the actions that will carry into the Action Tracker when you first close the assessment.
 
-![Share the results guide in Getting Started](../../assets/screenshots/v279/guide-share-the-results.png)
+![Share the results guide in Get Started](../../assets/screenshots/v279/guide-share-the-results.png)
 
-Open **Getting Started** in the application and select **Show me how** on this card to read its guide. Use the action button to continue to the relevant workspace. Available actions depend on your role and enabled features.
+Open **Get Started** in the application and select **Show me how** on this card to read its guide. Use the action button to continue to the relevant workspace. Available actions depend on your role and enabled features.
 
 ## Review suggestions and agree on project next steps
 

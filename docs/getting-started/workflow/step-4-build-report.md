@@ -7,9 +7,9 @@ tags:
 
 Combine a reusable web report template with findings and recommendations from each assessment. Add your analysis and Plan of Action in Report Builder, then preview how they appear alongside the template’s standard content.
 
-![Build your report guide in Getting Started](../../assets/screenshots/v279/guide-build-your-report.png)
+![Build your report guide in Get Started](../../assets/screenshots/v279/guide-build-your-report.png)
 
-Open **Getting Started** in the application and select **Show me how** on this card to read its guide. Use the action button to continue to the relevant workspace. Available actions depend on your role and enabled features.
+Open **Get Started** in the application and select **Show me how** on this card to read its guide. Use the action button to continue to the relevant workspace. Available actions depend on your role and enabled features.
 
 ## Web report template: reusable content
 

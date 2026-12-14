@@ -32,7 +32,7 @@ Where enabled, upload supporting evidence for the relevant question. Preview you
 
 Client-private assessments remain within the account team when **Hide from account executives & admins** is selected; staff preview does not bypass that setting.
 
-[Getting Started](getting-started.md) · [Start from the Library](library.md) · [Portal overview](index.md)
+[Get Started](getting-started.md) · [Start from the Library](library.md) · [Portal overview](index.md)
 
 ## Can I answer while offline?
 

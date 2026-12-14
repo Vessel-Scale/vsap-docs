@@ -7,9 +7,9 @@ tags:
 
 Give each client organization a home for its assessments and results. Add business details and contacts yourself, or share an intake form so organizations can enter their own information.
 
-![Add an account guide in Getting Started](../../assets/screenshots/v279/guide-add-an-account.png)
+![Add an account guide in Get Started](../../assets/screenshots/v279/guide-add-an-account.png)
 
-Open **Getting Started** in the application and select **Show me how** on this card to read its guide. Use the action button to continue to the relevant workspace. Available actions depend on your role and enabled features.
+Open **Get Started** in the application and select **Show me how** on this card to read its guide. Use the action button to continue to the relevant workspace. Available actions depend on your role and enabled features.
 
 ## What can an account represent?
 

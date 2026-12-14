@@ -9,7 +9,7 @@ Open **Accounts → account → Overview → View as Client** to explore the acc
 
 ## Walk through the client workflow
 
-Clients have their own Getting Started landing page: **Prepare → Assess → Review and act**. Help them review their account, find an assessment in the client Library, collect or complete responses, review results, and follow through on actions. Account, Actions, and Dashboard availability depends on enabled features.
+Clients have their own Get Started landing page: **Prepare → Assess → Review and act**. Help them review their account, find an assessment in the client Library, collect or complete responses, review results, and follow through on actions. Account, Actions, and Dashboard availability depends on enabled features.
 
 The client **Library** contains eligible published templates marked client-visible by an administrator. **Assessments** contains work created for the organization. Clients can choose **Create This Assessment for My Account** from an available Library type without waiting for an AE assignment.
 
@@ -23,11 +23,11 @@ In **Account → Reports**, review enabled entries for the individual assessment
 
 When a client cannot respond, check assessment status and dates. When a report is missing, check that the correct template is active, matches the assessment type, and is enabled for the relevant assessment/account. A published template alone does not make every report available.
 
-[Client Getting Started](getting-started.md) · [Account details](../accounts/details.md) · [Web report settings](../settings/web-reports.md) · [Permissions](../settings/permissions.md)
+[Client Get Started](getting-started.md) · [Account details](../accounts/details.md) · [Web report settings](../settings/web-reports.md) · [Permissions](../settings/permissions.md)
 
 ## Verify client results
 
-Enter through the account’s **View as Client** action and check the refreshed Getting Started cards and contextual help. Review the client Library, its assessment history, the assessment-specific report access switches and any Responses vs. industry card. A staff preview retains staff permissions; it does not grant access to client-private assessments or prove every control is editable by a client login.
+Enter through the account’s **View as Client** action and check the refreshed Get Started cards and contextual help. Review the client Library, its assessment history, the assessment-specific report access switches and any Responses vs. industry card. A staff preview retains staff permissions; it does not grant access to client-private assessments or prove every control is editable by a client login.
 
 Report Builder editing is available to clients for their own client-created assessments; staff-created assessments remain read-only. Compare the saved report, enabled content switches and generated PDF version before handing over a report link.
 

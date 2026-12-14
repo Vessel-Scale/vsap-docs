@@ -6,7 +6,7 @@ tags:
 
 # Design an Assessment Template
 
-Open **Getting Started → Design an assessment** or **Assessments → Library**. Start with **Browse** to copy a Shared Template Library template into your Library as a draft, or choose **Design Assessment** to create your own.
+Open **Get Started → Design an assessment** or **Assessments → Library**. Start with **Browse** to copy a Shared Template Library template into your Library as a draft, or choose **Design Assessment** to create your own.
 
 ## Prepare reusable content
 

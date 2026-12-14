@@ -11,7 +11,7 @@ tags:
 
 # Intake Forms
 
-Use **Getting Started → Add an account** to share an existing intake form, or manage configurations under **Accounts → Intake Forms**. Forms can collect account details only or create an assessment and redirect into it when configured. Select the assessment type after enabling **Create Assessment**, and review the public experience before sharing the link.
+Use **Get Started → Add an account** to share an existing intake form, or manage configurations under **Accounts → Intake Forms**. Forms can collect account details only or create an assessment and redirect into it when configured. Select the assessment type after enabling **Create Assessment**, and review the public experience before sharing the link.
 
 Intake forms are publicly accessible forms that collect company and contact information from prospective clients. When a visitor submits an intake form, their data is saved to the platform as an Account and Contact — and optionally, an Assessment is automatically created for them.
 

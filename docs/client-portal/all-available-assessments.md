@@ -13,4 +13,4 @@ Only templates made visible to clients by an administrator appear. A staff Libra
 
 Some older layouts grouped this catalog under All Available Assessments. Use the Library guide for the current workflow.
 
-[Client Library](library.md) · [Your assessments](assessments-table.md) · [Getting Started](getting-started.md)
+[Client Library](library.md) · [Your assessments](assessments-table.md) · [Get Started](getting-started.md)

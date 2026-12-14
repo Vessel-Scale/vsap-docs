@@ -243,7 +243,7 @@ See the [Create Assessment](assessments/create.md) guide for step-by-step instru
 
 ## How do I send an Assessment to respondents?
 
-Visit the [Send to Respondents](getting-started/workflow/step-3-deliver.md) guide in Getting Started to learn how to distribute assessments.
+Visit the [Send to Respondents](getting-started/workflow/step-3-deliver.md) guide in Get Started to learn how to distribute assessments.
 
 ---
 
@@ -279,7 +279,7 @@ Visit the [Edit Account](accounts/edit.md) page to learn how to update your acco
 
 ## How do I design a custom Assessment Definition?
 
-The [Design an Assessment](getting-started/before-you-begin/design-assessment.md) guide in Getting Started covers creating your custom assessment structure.
+The [Design an Assessment](getting-started/before-you-begin/design-assessment.md) guide in Get Started covers creating your custom assessment structure.
 
 ---
 
@@ -309,13 +309,13 @@ See [Create Assessment](library/create.md) in the Library section for instructio
 
 ## Where should a new user start?
 
-1. Open **Getting Started** using the rocket icon.
+1. Open **Get Started** using the rocket icon.
 
 2. Staff follow **Prepare → Deliver → Analyze**; clients follow **Prepare → Assess → Review and act**.
 
 3. Select a card for guidance and use its action button to continue.
 
-4. See [staff Getting Started](getting-started/index.md) or [client Getting Started](client-portal/getting-started.md).
+4. See [staff Get Started](getting-started/index.md) or [client Get Started](client-portal/getting-started.md).
 
 ## Where did Library, Reports, and Intake Forms move?
 

@@ -5,7 +5,7 @@ tags:
 
 # Client Library
 
-Open **Library** in the Client Portal or choose **Find an assessment** in Getting Started. This catalog contains the published assessment types your administrator has made visible to clients.
+Open **Library** in the Client Portal or choose **Find an assessment** in Get Started. This catalog contains the published assessment types your administrator has made visible to clients.
 
 ![Client-visible assessment Library](../assets/screenshots/v279/client-library.jpg)
 
@@ -23,7 +23,7 @@ If you want to keep self-created work within your account team, review **Privacy
 
 Clients use the supplied templates; they do not design staff Library content. The catalog shows eligible top-level types. Child assessments follow their parent’s workflow.
 
-[Client Getting Started](getting-started.md) · [Your assessments](assessments-table.md) · [Available assessment catalog](all-available-assessments.md)
+[Client Get Started](getting-started.md) · [Your assessments](assessments-table.md) · [Available assessment catalog](all-available-assessments.md)
 
 ## Preview before creating an assessment
 

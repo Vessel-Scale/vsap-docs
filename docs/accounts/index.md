@@ -8,7 +8,7 @@ tags:
 
 # Accounts
 
-Start with **Getting Started → Prepare → Add an account**, or open **Accounts** in the sidebar. Check for an existing organization before adding another. Use **Accounts → Intake Forms** when organizations should enter their own information. Account-specific assessments, reports, contacts, assignments, and actions are grouped on the account details page.
+Start with **Get Started → Prepare → Add an account**, or open **Accounts** in the sidebar. Check for an existing organization before adding another. Use **Accounts → Intake Forms** when organizations should enter their own information. Account-specific assessments, reports, contacts, assignments, and actions are grouped on the account details page.
 
 The Accounts section lets you manage all organizations and companies tracked in the platform.
 

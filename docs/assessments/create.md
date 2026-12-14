@@ -6,7 +6,7 @@ tags:
 
 # Assign an Assessment
 
-Choose **Assign Assessment** from Getting Started or the account’s Assessments area. This creates an account-specific assessment from a published Library template.
+Choose **Assign Assessment** from Get Started or the account’s Assessments area. This creates an account-specific assessment from a published Library template.
 
 ![Assign Assessment form](../assets/screenshots/v275/assign-assessment.png)
 

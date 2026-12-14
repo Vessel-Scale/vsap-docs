@@ -7,9 +7,9 @@ tags:
 
 Choose an account and template, then plan dates, recipients, and response options. Optionally set a response target and reminders, and review the draft before starting collection.
 
-![Assign an assessment guide in Getting Started](../../assets/screenshots/v279/guide-assign-an-assessment.png)
+![Assign an assessment guide in Get Started](../../assets/screenshots/v279/guide-assign-an-assessment.png)
 
-Open **Getting Started** in the application and select **Show me how** on this card to read its guide. Use the action button to continue to the relevant workspace. Available actions depend on your role and enabled features.
+Open **Get Started** in the application and select **Show me how** on this card to read its guide. Use the action button to continue to the relevant workspace. Available actions depend on your role and enabled features.
 
 ## Choose the account and assessment type
 

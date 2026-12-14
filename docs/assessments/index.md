@@ -21,11 +21,11 @@ Use **Assessments** to manage assessments assigned to accounts. Collection cards
 
 ## Run an assessment
 
-Follow the in-product Getting Started guide: **Assign an assessment → Deliver to respondents → Build your report → Share the results**. Assessments move through **Draft → In Progress → Results Review → Closed**. Parent and child assessments can have distinct response counts and status; review the relevant member of the group before interpreting its results.
+Follow the in-product Get Started guide: **Assign an assessment → Deliver to respondents → Build your report → Share the results**. Assessments move through **Draft → In Progress → Results Review → Closed**. Parent and child assessments can have distinct response counts and status; review the relevant member of the group before interpreting its results.
 
 Client-private assessments remain hidden from ordinary admin and AE views. Account and response access also follow your permissions.
 
-[Assign an assessment](create.md) · [Assessment details](details.md) · [Getting Started](../getting-started/index.md) · [Library](../library/index.md)
+[Assign an assessment](create.md) · [Assessment details](details.md) · [Get Started](../getting-started/index.md) · [Library](../library/index.md)
 
 ## Current assessment workspace
 
